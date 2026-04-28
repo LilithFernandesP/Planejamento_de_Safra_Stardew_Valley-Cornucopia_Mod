@@ -1,0 +1,718 @@
+Image,Name,Ingredients,Restores,Buff(s),Buff Duration,Recipe Source(s),Configuration Setting,Sell Price
+,'Otai,Any Fruit (1) Coconut Milk (1),0030,None,None,Recipe Book: Islands of the Gem Sea,World Traveler - Extended,0220
+,Açorda,Bread (1) Any Egg (1) Coriander Seeds (1),0040,None,None,Recipe Book: Highlands & Lowlands,World Traveler - Extended,0140
+,Acorn Bread,Acorn (5),0040,Foraging (+2),9min 20s,Recipe Book: Foggy Woodlands,World Traveler - Vanilla,0120
+,Akara,Green Bean (1) Habanero (1) Palm Oil (1),0070,Attack (+5%),7min,Recipe Book: Sunset Savannas,World Traveler - Extended,0315
+,Alegría,Amaranth (1) Honey (1) Roasted Sunflower Seeds (1),0060,None,None,Recipe Book: Foggy Woodlands,World Traveler - Extended,0300
+,Alfajores,Caramel (1) Wheat Flour (1) Any Egg (1),0046,None,None,"Recipe Book: Cakes, Cookies & More",World Traveler - Extended,0175
+,Aloe Cooler,Aloe (1) Honey (1),0030,Immunity (+3),11min 40s,Recipe Book: Foggy Woodlands,World Traveler - Extended,0250
+,Ambrosia,Orange (1) Cherry (1) Marshmallow (2),0090,Immunity (+4) Magnetism (+32),16min 48s,"The Queen of Sauce Sweet Sensations 2 Summer, Year 1",,The Queen of Sauce,Sweet Sensations,"2 Summer, Year 1",World Traveler - Extended,0215
+,The Queen of Sauce
+Sweet Sensations
+"2 Summer, Year 1"
+,Anchovy Pizza,Wheat Flour (1) Any Cheese (1) ♦ Anchovy (2) Pomegranate (1),0080,None,None,Recipe in a Bottle,Home Cook - Vanilla,0400
+,Ancient Wonder,Void Salmon (1) Ancient Fruit (1) Garum (1),0110,Fishing (+5),11min 40s,Dwarf (8 ),Home Cook - Extended,1200
+,Animal Crackers,Wheat Flour (1) Any Sugar (1) ♦ Salt (1),0036,None,None,Vincent (8 ),World Traveler - Essential,0160
+,Ants on a Log,Celery (1) Any Nut Butter (1) ♦ Raisins (1),0020,Attack (+2),7min,Krobus (5+ ),World Traveler - Extended,0050
+,Apple Cider,Apple (2) Any Sugar (1) ♦,0026,None,None,"The Stardrop Saloon for data-sort-value=""300""> 300g",Home Cook - Vanilla,0200
+,Arepas,Corn Flour (1) Any Cheese (1) ♦ Any Cooking Oil (1) ♦,0020,Max Energy (+40) Luck (+1),9min 20s,Recipe Book: Foggy Woodlands,World Traveler - Essential,0200
+,Armored Turnips,Turnip (1) Whole-Grain Flour (1) Any Cheese (1) ♦,0060,Defense (+4),7min,Combat Level (7),Home Cook - Extended,0340
+,Asparagus Delight,Any Fish (1) ♦ Asparagus (1) Lemon (1),0050,None,None,Alex (6+ ),Home Cook - Extended,0200
+,Atole,Corn Flour (1) Cinnamon Sticks (1) Vanilla (1),0036,Mining (+2) Immunity (+2),14min,Recipe Book: Foggy Woodlands,World Traveler - Extended,0300
+,Autumn Casserole,Turnip (1) Broccoli (1) Any Milk (1) ♦ Any Cheese (1) ♦,0100,Defense (+3),9min 20s,Emily (5+ ),Home Cook - Extended,0420
+,Autumn Muffin,Pumpkin (1) Wheat Flour (1) Brown Sugar (1) Any Egg (1),0060,None,None,Haley (4+ ),Home Cook - Essential,0200
+,Avocado Toast,Bread Avocado (1),0050,Luck (+1),5min 50s,Sam (4+ ),Home Cook - Essential,0300
+,Baba Ghanoush,Eggplant (2) Olive Oil (1) Tahini (1),0086,None,None,Cooking Lesson #4,World Traveler - Extended,0510
+,Bacalaítos,Lingcod (1) Wheat Flour (1) Any Cooking Oil (1) ♦,0066,None,None,Recipe Book: Islands of the Gem Sea,World Traveler - Vanilla,0220
+,Baked Apple,Apple (1) Cinnamon Sticks (1),0040,None,None,"Night Market , Day 1 data-sort-value=""100""> 100g",Home Cook - Extended,0175
+,Baked Beans,Navy Beans (3) Brown Sugar (1),0030,Magnetism (+32),9min 20s,Recipe Book: Comfort Food & Fare,World Traveler - Extended,0225
+,Baked Potato,Potato Spring Onion Purple Mushroom,0060,None,None,Recipe in a Bottle,Home Cook - Essential,0325
+,Baked Sweet Potato,Sweet Potato (1),0050,Foraging (+1),4min 40s,Foraging Skill Level (4),World Traveler - Extended,0150
+,Baklava,Pistachio (1) Wheat Flour (1) Honey (1),0060,Attack (+1) Max Energy (+30),9min 20s,Abigail (4+ ),Home Cook - Essential,0350
+,Banana Bread,Banana (1) Wheat Flour (1) Brown Sugar (1),0060,None,None,Recipe in a Bottle,Home Cook - Essential,0225
+,Banana Curry,Banana (1) Ginger (1) Coconut (1),0070,Farming (+1),11min 40s,Island Trader for Bone Fragment (30),World Traveler - Vanilla,0210
+,Banga Rice,Rice (1) Palm Nut (3) Shrimp (1),0066,None,None,Recipe Book: Sunset Savannas,World Traveler - Extended,0190
+,Banh Mi,Bread (1) Cucumber (1) Carrot (1) Pickles (1),0080,Farming (+2),9min 20s,Sebastian (4+ ),Home Cook - Essential,0275
+,Bannock,Wheat Flour (1) Jelly (1),0026,None,None,"The Queen of Sauce Around the World 20 Winter, Year 1",,The Queen of Sauce,Around the World,"20 Winter, Year 1",World Traveler - Extended,0100
+,The Queen of Sauce
+Around the World
+"20 Winter, Year 1"
+,Banoffee Pie,Banana (1) Toffee (1) Any Milk (1),0060,None,None,"Recipe Book: Cakes, Cookies & More",World Traveler - Extended,0260
+,Baumkuchen,Wheat Flour (1) Any Egg (1) Vanilla (1),0030,None,None,"The Queen of Sauce Sweet Sensations 2 Winter, Year 2",,The Queen of Sauce,Sweet Sensations,"2 Winter, Year 2",World Traveler - Extended,0200
+,The Queen of Sauce
+Sweet Sensations
+"2 Winter, Year 2"
+,Bazin,Whole-Grain Flour (1) Tomato (1) Any Egg (1),0032,Mining (+2),16min 48s,Recipe Book: Sunset Savannas,World Traveler - Extended,0125
+,Bean Burger,Bread (1) Black Beans (3) Red Onion (1) Any Cheese (1) ♦,0086,Mining (+3) Attack (+2),14min,Recipe in a Bottle,Home Cook - Extended,0400
+,Bean Chili,Kidney Beans (3) Tomato (1) Chili Powder (1) Cumin Seeds (1),0060,Attack (+2),16min 48s,Recipe in a Bottle,World Traveler - Extended,0300
+,Bean Quesadilla,Tortilla (1) Black Beans (3) Any Cheese (1) ♦ Jalapeño (1),0076,None,None,Recipe in a Bottle,Home Cook - Extended,0310
+,Bear Candy,Crystal Fruit (2) Maple Syrup (1),0090,Foraging (+1),5min 50s,Recipe Book: Foggy Woodlands,World Traveler - Extended,0360
+,Beyaynetu,Lentils (1) Chickpea (1) Mustard Greens (1) Injera (1),0040,Mining (+4) Crit. Chance (+1.5x),11min 40s,Recipe Book: Sunset Savannas,World Traveler - Extended,0200
+,Bibimbap,Rice (1) Any Egg (1) Any Vegetable (3) ♦ Chili Oil (1),0080,None,None,"The Queen of Sauce Around the World 6 Spring, Year 2",,The Queen of Sauce,Around the World,"6 Spring, Year 2",World Traveler - Extended,0400
+,The Queen of Sauce
+Around the World
+"6 Spring, Year 2"
+,Biscotti,Almond (2) Wheat Flour (1) Any Egg (1) Any Sugar (1) ♦,0036,None,None,Recipe Book: Breakfast Around the World,World Traveler - Extended,0240
+,Biscuit,Wheat Flour (1) Any Milk (1) Any Butter (1) ♦,0046,None,None,Recipe Book: Comfort Food & Fare,World Traveler - Extended,0275
+,Black Soup,Bug Meat (20) Vinegar (1) Salt (1),0034,Attack (+3) Weapon Speed (+20%),9min 20s,Sandy (10 ),World Traveler - Vanilla,0200
+,Blackened Fish,Dorado (1) Paprika (1) Pepper (1),0050,Fishing (+2) Mining (+1),11min 40s,"The Queen of Sauce Around the World 6 Winter, Year 1",,The Queen of Sauce,Around the World,"6 Winter, Year 1",World Traveler - Extended,0280
+,The Queen of Sauce
+Around the World
+"6 Winter, Year 1"
+,Blini,Buckwheat Flour (1) Cream Cheese (1) Caviar (1) Smoked Salmon (1),0080,None,None,"The Queen of Sauce Around the World 27 Fall, Year 1",,The Queen of Sauce,Around the World,"27 Fall, Year 1",World Traveler - Extended,0500
+,The Queen of Sauce
+Around the World
+"27 Fall, Year 1"
+,Boiled Peanuts,Peanut (3),0036,Magnetism (+32),7min,Recipe Book: Comfort Food & Fare,World Traveler - Essential,0150
+,Börek,Mashed Potatoes (1) Onion (1) Wheat Flour (1) Paprika (1),0080,Defense (+1) Max Energy (+50),11min 40s,Recipe Book: Sunset Savannas,World Traveler - Extended,0350
+,Borsch,Beet (3) Parsley (1) Any Milk (1),0070,None,None,"The Queen of Sauce Around the World 27 Summer, Year 1",,The Queen of Sauce,Around the World,"27 Summer, Year 1",World Traveler - Extended,0325
+,The Queen of Sauce
+Around the World
+"27 Summer, Year 1"
+,Bouillabaisse,Scorpion Carp (1) Cockle (1) Broth (1),0050,Fishing (+3),16min 48s,Recipe Book: Highlands & Lowlands,World Traveler - Extended,0300
+,Bouquet Crêpe,Wheat Flour (1) Any Egg (1) Any Edible Flower (3) ♦ Lettuce (1),0056,Foraging (+4),4min 40s,Penny (4+ ),Home Cook - Essential,0300
+,Bread Pudding,Bread (1) Any Milk (1) ♦ Raisins (1),0060,Max Energy (+30),9min 20s,"Feast of the Winter Star for data-sort-value=""200""> 200g",Home Cook - Vanilla,0225
+,Bread Soup,Zucchini (1) Bread (1) Garlic (1),0050,Max Energy (+50),16min 48s,Recipe Book: Northern Expanse,World Traveler - Essential,0150
+,Breakfast Cereal,Any Flour (1) ♦ Dried Fruit (1) Any Milk (1),0066,Max Energy (+30),7min,Recipe Book: Breakfast Around the World,World Traveler - Essential,0250
+,Breakfast Scramble,Tofu (1) Avocado (1) Any Edible Mushroom (1),0070,Farming (+3) Foraging (+1),7min,Alex (4+ ),Home Cook - Essential,0400
+,Broccoli and Cheese,Broccoli (1) Any Cheese (1) ♦,0046,None,None,Leah (8+ ),Home Cook - Vanilla,0225
+,Broccoli Cheese Soup,Broccoli (1) Any Cheese (1) ♦ Oregano (1),0056,None,None,Recipe in a Bottle,World Traveler - Extended,0250
+,Broth,Onion (1) Carrot (1) Celery (1),0030,Health Regen (+1/sec),2min 20s,Recipe in a Bottle,Home Cook - Extended,0175
+,Brown Sugar,Sugar (1) Molasses (1),0010,None,None,"Marnie's Ranch for data-sort-value=""50""> 50g",Home Cook - Essential,0075
+,Brownie,Chocolate (1) Wheat Flour (1) Any Milk (1) Any Egg (1),0060,None,None,Abigail (2+ ),Home Cook - Essential,0150
+,Butter Cake,Any Butter (1) ♦ Wheat Flour (1) Any Sugar (1) ♦ Any Egg (1),0070,None,None,"Recipe Book: Cakes, Cookies & More",World Traveler - Extended,0250
+,Buttermilk Soup,Bread (1) Any Milk (1) Lemon (1),0034,None,None,Recipe Book: Northern Expanse,World Traveler - Extended,0175
+,Butternut Squash Soup,Butternut Squash (1) Any Butter (1) ♦,0034,None,None,Recipe in a Bottle,Home Cook - Extended,0260
+,Butterscotch,Brown Sugar (1) Any Butter (1) ♦,0036,None,None,"Spirit's Eve for data-sort-value=""100""> 100g",World Traveler - Extended,0180
+,Cabbage Roll,Cabbage (1) Buckwheat (1) Tomato (1),0060,None,None,"The Queen of Sauce Around the World 20 Spring, Year 1",,The Queen of Sauce,Around the World,"20 Spring, Year 1",World Traveler - Extended,0225
+,The Queen of Sauce
+Around the World
+"20 Spring, Year 1"
+,Cacio e Pepe,Semolina Noodles (1) Any Cheese (1) ♦ Pepper (1),0030,Defense (+2) Luck (+1),4min 40s,"The Queen of Sauce Around the World 27 Spring, Year 1",,The Queen of Sauce,Around the World,"27 Spring, Year 1",World Traveler - Extended,0325
+,The Queen of Sauce
+Around the World
+"27 Spring, Year 1"
+,Cake Pops,Chocolate Cake (1) Pink Cake (1) Chocolate (1),0040,None,None,"Night Market , Day 2 data-sort-value=""400""> 400g",World Traveler - Essential,0125
+,Caldo de Camarón,Shrimp (1) Any Vegetable (1) ♦ Any Chili (1) ♦,0050,Speed (+1) Fishing (+1),9min 20s,Recipe Book: Islands of the Gem Sea,World Traveler - Vanilla,0100
+,Calico Bar,Coconut (1) Pecan (1) Chocolate (1),0080,None,None,"The Queen of Sauce Sweet Sensations 16 Summer, Year 1",,The Queen of Sauce,Sweet Sensations,"16 Summer, Year 1",World Traveler - Extended,0275
+,The Queen of Sauce
+Sweet Sensations
+"16 Summer, Year 1"
+,Candied Almonds,Almond (3) Cinnamon Sticks (1) Any Sugar (1) ♦,0070,Foraging (+1),9min 20s,"Stardew Valley Fair for data-sort-value=""100""> 100",World Traveler - Extended,0100
+,Candied Cherries,Cherry (2) Any Sugar (1) ♦,0036,None,None,"Recipe Book: Cakes, Cookies & More",World Traveler - Vanilla,0125
+,Candied Orange Peel,Orange Zest (1) Any Sugar (1) ♦,0036,None,None,"Recipe Book: Cakes, Cookies & More",World Traveler - Extended,0125
+,Candied Pineapple,Pineapple (1) Any Sugar (1) ♦,0036,None,None,"Recipe Book: Cakes, Cookies & More",World Traveler - Essential,0150
+,Candy Apple,Apple (1) Any Sugar (1) ♦,0036,None,None,"Stardew Valley Fair for data-sort-value=""50""> 50",Home Cook - Vanilla,0075
+,Candy Corn,Honey (1) Beeswax (1) Vanilla (1),0050,None,None,"Spirit's Eve for data-sort-value=""50""> 50g",World Traveler - Extended,0300
+,Cannoli,Any Soft Cheese (1) ♦ Wheat Flour (1) Any Sugar (1) ♦,0080,Mining (+2),9min 20s,"The Queen of Sauce Sweet Sensations 2 Winter, Year 1",,The Queen of Sauce,Sweet Sensations,"2 Winter, Year 1",World Traveler - Extended,0360
+,The Queen of Sauce
+Sweet Sensations
+"2 Winter, Year 1"
+,Caponata,Eggplant (1) Tomato (1) Celery (1) Brined Olives (1),0060,Weapon Speed (+10%) Crit.Chance (+1.5x),14min,Recipe Book: Highlands & Lowlands,World Traveler - Extended,0350
+,Caprae Salad,Any Soft Cheese (1) ♦ Tomato (1) Basil (1) Any Cooking Oil (1) ♦,0080,None,None,Leah (2+ ),Home Cook - Essential,0400
+,Caramel,Sugar (2) Any Milk (1),0036,None,None,"Egg Festival for data-sort-value=""200""> 200g",Home Cook - Essential,0080
+,Caramel Apple,Apple (1) Caramel (1),0050,Luck (+1),4min 40s,"Stardew Valley Fair for data-sort-value=""50""> 50",Home Cook - Essential,0150
+,Caramel Egg,Chocolate (1) Caramel (1),0040,None,None,"Egg Festival for data-sort-value=""100""> 100g",Home Cook - Essential,0125
+,Caramelized Bananas,Banana (1) Any Butter (1) ♦ Any Sugar (1) ♦,0040,None,None,"Night Market , Day 2 data-sort-value=""100""> 100g",World Traveler - Extended,0150
+,Caramelized Onions,Onion (2) Any Cooking Oil (1) ♦,0050,None,None,Recipe Book: Comfort Food & Fare,World Traveler - Essential,0125
+,Carpaccio,Any Fish (1) Lemon (1) Salt (1),0036,Fishing (+1) Luck (+1),9min 20s,Recipe Book: Highlands & Lowlands,World Traveler - Extended,0200
+,Cassata,Any Soft Cheese (1) ♦ Any Candied Fruit (1) ♦ Wheat Flour (1) Any Sugar (1) ♦,0090,Luck (+2),16min 48s,"Recipe Book: Cakes, Cookies & More",World Traveler - Vanilla,0500
+,Cassava Cake,Cassava (1) Coconut Milk (1) Any Sugar (1) ♦ Any Egg (1),0060,Farming (+1),14min,Recipe Book: Islands of the Gem Sea,World Traveler - Extended,0150
+,Castella,Vanilla (1) Wheat Flour (1) Any Milk (1) Any Egg (1),0060,None,None,Marnie (8 ),World Traveler - Essential,0300
+,Century Congee,Rice (1) Century Egg (1),0070,Max Energy (+30) Immunity (+6),11min 40s,Recipe Book: Breakfast Around the World,World Traveler - Extended,0390
+,Ceviche,Any Fish (1) Lime (1),0046,Fishing (+2),4min 40s,"The Queen of Sauce Around the World 13 Fall, Year 2",,The Queen of Sauce,Around the World,"13 Fall, Year 2",World Traveler - Extended,0220
+,The Queen of Sauce
+Around the World
+"13 Fall, Year 2"
+,Champurrado,Corn Flour (1) Cocoa Pod (1) Orange Zest (1),0036,Immunity (+4) Defense (+1),11min 40s,Recipe Book: Foggy Woodlands,World Traveler - Extended,0240
+,Cheese Board,Any Cheese (1) ♦ Bread (1) Olive (2) Grape (2),0084,None,None,"The Stardrop Saloon for data-sort-value=""400""> 400g",World Traveler - Essential,0320
+,Cheese Fries,Potato Fries (1) Any Cheese (1) ♦,0030,None,None,Recipe Book: Snack Food & Street Food,World Traveler - Vanilla,0175
+,Cheese Ramen,Wheat Noodles (1) Any Cheese (1) ♦ Spring Onion (1),0066,Mining (+1),16min 48s,Recipe Book: Whispers of the Peaks,World Traveler - Vanilla,0290
+,Cheesecake,Cream Cheese (1) Blackberry (2) Cookie (1) Any Milk (1) ♦ Any Sugar (1) ♦,0060,None,None,George (8 ),World Traveler - Vanilla,0380
+,Cheezie Curlz,Any Cheese (1) ♦ Corn Flour (1),0030,None,None,Recipe Book: Snack Food & Street Food,World Traveler - Extended,0200
+,Chef Salad,Lettuce (1) Any Cheese (1) ♦ Cucumber (1) Any Egg (1) Tomato (1),0046,None,None,Elliott (4+ ),Home Cook - Essential,0300
+,Chilled Tofu,Tofu (1) Sesame Oil (1) Soy Sauce (1) Spring Onion (1),0080,None,None,Recipe Book: Whispers of the Peaks,World Traveler - Extended,0400
+,Chipa Guasu,Corn (1) Any Cheese (1) ♦ Any Milk (1) ♦,0060,None,None,Recipe Book: Islands of the Gem Sea,World Traveler - Vanilla,0295
+,Chips and Guacamole,Avocado (1) Garlic (1) Cilantro (1) Tortilla (1),0054,None,None,Cooking Lesson #3,World Traveler - Extended,0210
+,Chips and Salsa,Any Chili Pepper (1) ♦ Onion (1) Cilantro (1) Tortilla (1),0054,None,None,Cooking Lesson #3,World Traveler - Extended,0190
+,Chocolate,Cocoa Pod (1) Any Milk (1) Sugar (1),0036,None,None,"Stardrop Saloon for data-sort-value=""50""> 50g",Home Cook - Essential,0100
+,Chocolate Banana,Chocolate (1) Banana (1),0060,None,None,Recipe Book: Snack Food & Street Food,World Traveler - Essential,0175
+,Chocolate Covered Strawberry,Chocolate (1) Strawberry (1),0050,None,None,"Flower Dance for data-sort-value=""80""> 80g",World Traveler - Essential,0150
+,Chocolate Lava Cake,Chocolate (1) Any Butter (1) ♦ Wheat Flour (1) Any Sugar (1) ♦ Any Egg (1),0100,None,None,"Recipe Book: Cakes, Cookies & More",World Traveler - Extended,0400
+,Chocolate Pudding,Chocolate (1) Any Milk (1) Any Sugar (1) ♦,0050,None,None,"The Stardrop Saloon for data-sort-value=""100""> 100g",Home Cook - Essential,0110
+,Chocolate Truffles,Chocolate (1) White Chocolate (1) Any Milk (1),0046,None,None,"Flower Dance for data-sort-value=""800""> 800g",World Traveler - Extended,0150
+,Churros,Wheat Flour (1) Caramel (1) Any Milk (1),0040,None,None,"The Queen of Sauce Sweet Sensations 2 Spring, Year 2",,The Queen of Sauce,Sweet Sensations,"2 Spring, Year 2",World Traveler - Extended,0275
+,The Queen of Sauce
+Sweet Sensations
+"2 Spring, Year 2"
+,Cinderdoodles,Cinnamon Sticks (1) Wheat Flour (1) Any Sugar (1) ♦ Any Egg (1) ♦,0036,None,None,Abigail (6+ ),Home Cook - Extended,0130
+,Cinnamon Apple Pie,Apple (1) Cinnamon Sticks (1) Wheat Flour (1) Brown Sugar (1),0086,Health Regen (+0.5/sec) Stamina Regen. (+1/sec),11min 40s,"The Queen of Sauce Sweet Sensations 2 Fall, Year 1",,The Queen of Sauce,Sweet Sensations,"2 Fall, Year 1",World Traveler - Extended,0350
+,The Queen of Sauce
+Sweet Sensations
+"2 Fall, Year 1"
+,Cinnamon Roll,Cinnamon Sticks (1) Wheat Flour (1) Any Sugar (1) ♦ Any Egg (1) ♦,0050,None,None,Penny (6+ ),Home Cook - Extended,0250
+,Clafoutis,Groundcherries (2) Wheat Flour (1) Any Yogurt (1) ♦ Any Sugar (1),0064,None,None,Recipe Book: Breakfast Around the World,World Traveler - Extended,0400
+,Clay Pot Noodles,Glass Noodles (1) Shrimp (1) Soy Sauce (1) Cilantro (1),0088,Defense (+3) Knockback (+20%),16min 48s,Recipe Book: The Golden Delta,World Traveler - Extended,0450
+,Coastal Feast,Shad (2) Clam (2) Blackberry (4) Cave Carrot (1),0140,Fishing (+4),11min 40s,Recipe Book: Foggy Woodlands,World Traveler - Vanilla,0280
+,Coconut Fish,Any Fish (1) Coconut (1),0040,None,None,Recipe Book: Islands of the Gem Sea,World Traveler - Vanilla,0100
+,Coconut Shrimp,Rice (1) Shrimp (1) Coconut (1),0080,None,None,Recipe Book: The Golden Delta,World Traveler - Vanilla,0200
+,Coffee Cake,Coffee (1) Wheat Flour (1) Any Sugar (1) ♦ Any Egg (1) ♦,0060,Speed (+0.5),16min 48s,Harvey (8+ ),Home Cook - Vanilla,0225
+,Colcannon,Potato (2) Cabbage (1) Any Butter (1) ♦,0030,Health Regen (+2/sec),3min 30s,Recipe Book: Highlands & Lowlands,World Traveler - Extended,0200
+,Corn Mush,Corn Flour (1) Acorn (1) Raspberry (1),0072,None,None,Recipe Book: Foggy Woodlands,World Traveler - Extended,0300
+,Cornbread,Corn Flour (1),0020,None,None,"Stardew Valley Fair for data-sort-value=""100""> 100",Home Cook - Vanilla,0060
+,Cottage Breakfast,Any Milk (1) Orange (1) Any Edible Mushroom (1) ♦,0160,None,None,Recipe Book: Breakfast Around the World,World Traveler - Vanilla,0200
+,Cotton Candy,Sugar (1),0050,None,None,"Night Market , Day 2 data-sort-value=""200""> 200g",World Traveler - Vanilla,0050
+,Couscous,Semolina Flour (1) Bell Pepper (1) Any Root Vegetable (1) ♦ Chickpea (2),0072,Farming (+2) Luck (+1),16min 48s,Recipe Book: Sunset Savannas,World Traveler - Extended,0450
+,Crab and Callaloo,Crab (1) Amaranth (1) Nutmeg (1) Coconut Milk (1),0072,Fishing (+3),14min,Recipe Book: Islands of the Gem Sea,World Traveler - Extended,0450
+,Crab Dip,Crab (1) Cream Cheese (1) Any Mayonnaise (1) ♦,0068,None,None,Recipe in a Bottle,Home Cook - Essential,0260
+,Crab Rangoons,Crab (1) Cream Cheese (1) Wheat Flour (1) Any Cooking Oil (1) ♦,0030,Max Energy (+60),9min 20s,Maru (8+ ),Home Cook - Vanilla,0200
+,Crab Roll,Avocado (1) Crab (1) Cucumber (1) Rice (1) Seaweed (1),0040,Fishing (+1) Luck (+2),14min,Recipe Book: Whispers of the Peaks,World Traveler - Essential,0250
+,Cream Cheese,Any Milk (1) ♦,0016,None,None,Recipe in a Bottle,Home Cook - Vanilla,0080
+,Cream Puff,Any Milk (1) ♦ Wheat Flour (1) Any Sugar (1) ♦,0060,None,None,Recipe in a Bottle,Home Cook - Vanilla,0225
+,Cream Stew,Potato (1) Carrot (1) Spring Onion (1) Any Milk (1),0044,None,None,Recipe Book: Northern Expanse,World Traveler - Vanilla,0250
+,Creamed Corn,Corn (3),0040,None,None,Recipe Book: Comfort Food & Fare,World Traveler - Vanilla,0100
+,Crème Brûlée,Vanilla (1) Any Milk (1) Any Egg (1) Any Sugar (1) ♦,0060,None,None,Elliott (2+ ),Home Cook - Essential,0260
+,Crispy Rice Bowl,Rice (1) Herring (1) Soybeans (2) Any Vegetable (1) ♦,0088,Mining (+2) Max Energy (+30),11min 40s,Recipe Book: Whispers of the Peaks,World Traveler - Essential,0320
+,Critter Fritter,Bug Steak (1) Any Flour (1) ♦ Any Cooking Oil (1) ♦,0016,Attack Multiplier (+10%),7min,Krobus (8+ ),World Traveler - Vanilla,0120
+,Croissant,Wheat Flour (1) Any Butter (1) ♦,0020,Mining (+2),5min 50s,Recipe Book: Breakfast Around the World,World Traveler - Extended,0110
+,Croquette,Potato (2) Any Cooking Oil (1) ♦,0072,None,None,Recipe Book: Snack Food & Street Food,World Traveler - Vanilla,0180
+,Crumb Cake,Pumpkin (1) Wheat Flour (1) Any Sugar (1) ♦ Any Egg (1),0060,None,None,"The Queen of Sauce Sweet Sensations 9 Fall, Year 1",,The Queen of Sauce,Sweet Sensations,"9 Fall, Year 1",World Traveler - Extended,0210
+,The Queen of Sauce
+Sweet Sensations
+"9 Fall, Year 1"
+,Cucumber Kimchi,Cucumber (1) Any Chili Pepper ♦,0032,None,None,Recipe Book: The Golden Delta,World Traveler - Essential,0150
+,Cucumber Roll,Cucumber (1) Rice (1) Seaweed (1),0040,None,None,Recipe Book: Whispers of the Peaks,World Traveler - Essential,0220
+,Cucumber Sandwich,Bread (1) Cucumber (1) Any Mayonnaise (1) ♦,0020,Farming (+1),9min 20s,Recipe Book: Comfort Food & Fare,World Traveler - Essential,0065
+,Cupcakes,Chocolate (1) Wheat Flour (1) Any Sugar (1) ♦ Any Egg (1),0040,None,None,"Flower Dance for data-sort-value=""140""> 140g",World Traveler - Essential,0400
+,Curry Powder,Coriander Seeds (1) Turmeric (1) Cumin Seeds (1) Fenugreek (1) Any Chili Pepper (1) ♦,-300,None,None,Cooking Lesson #2,World Traveler - Extended,0100
+,Daifuku,Mochi (1) Adzuki Bean (1) Strawberry (1),0090,None,None,"The Queen of Sauce Sweet Sensations 9 Spring, Year 2",,The Queen of Sauce,Sweet Sensations,"9 Spring, Year 2",World Traveler - Extended,0200
+,The Queen of Sauce
+Sweet Sensations
+"9 Spring, Year 2"
+,Dal Tadka,Lentils (1) Shallot (1) Tomato (1) Curry Powder (1),0110,Speed (+1) Attack (+2),11min 40s,Recipe Book: The Crescent Sea,World Traveler - Extended,0400
+,Dango,Mochi (1),0070,Magnetism (+32),10min 30s,"Night Market , Day 2 data-sort-value=""200""> 200g",Home Cook - Essential,0100
+,Deviled Eggs,Any Egg (2) Any Mayonnaise (1) ♦ Paprika (1),0046,Max Energy (+50) Luck (+1),7min,Cooking Lesson #5,World Traveler - Extended,0350
+,Dolmas,Rice (1) Pine Nuts (1) Kale (1) Olive Oil (1),0054,None,None,Recipe Book: The Crescent Sea,World Traveler - Extended,0230
+,Donut,Wheat Flour (1) Any Sugar (1) ♦ Any Egg (1) ♦,0060,None,None,Sam (8+ ),Home Cook - Vanilla,0225
+,Dragon Roll,Avocado (1) Lava Eel (1) Shrimp (1) Rice (1) Seaweed (1),0040,Attack (+4) Luck (+2),9min 20s,Recipe in a Bottle,Home Cook - Essential,0220
+,Drunkard's Noodles,Rice Noodles (1) Basil (1) Peppercorn (1) Squid (1) Any Chili Pepper (1) ♦,0100,Speed (+1) Crit. Chance (+2x),16min 48s,Recipe Book: The Golden Delta,World Traveler - Extended,0750
+,Durian Crispies,Durian (1) Salt (1),0032,None,None,Recipe Book: The Golden Delta,World Traveler - Extended,0250
+,Éclair,Chocolate (1) Wheat Flour (1) Any Milk (1),0040,None,None,"The Queen of Sauce Sweet Sensations 2 Spring, Year 3",,The Queen of Sauce,Sweet Sensations,"2 Spring, Year 3",World Traveler - Extended,0350
+,The Queen of Sauce
+Sweet Sensations
+"2 Spring, Year 3"
+,Edamame,Soybeans (2) Salt (1),0024,None,None,Maru (2+ ),Home Cook - Essential,0150
+,Eel Bowl,Eel (1) Rice (1) Soy Sauce (1),0080,Fishing (+2),11min 40s,Recipe Book: Whispers of the Peaks,World Traveler - Extended,0300
+,Eel Pie,Eel (1) Wheat Flour Any Cheese (1) ♦,0120,Immunity (+10) Knockback (+10%),16min 48s,Recipe Book: Highlands & Lowlands,World Traveler - Vanilla,0225
+,Egg Foo Young,Any Egg (1) Any Vegetable (1) ♦ Beansprouts (1) Oyster Sauce (1),0052,None,None,Recipe Book: The Golden Delta,World Traveler - Extended,0600
+,Egg Salad,Any Egg (1) Any Mayonnaise (1) ♦ Mustard (1) Pepper (1),0048,None,None,Recipe Book: Comfort Food & Fare,World Traveler - Extended,0400
+,Egg Tarts,Any Egg (1) Any Flour (1) ♦ Any Butter (1) ♦,0052,None,None,"The Queen of Sauce Around the World 13 Spring, Year 1",,The Queen of Sauce,Around the World,"13 Spring, Year 1",World Traveler - Extended,0300
+,The Queen of Sauce
+Around the World
+"13 Spring, Year 1"
+,Eggnog,Any Egg (1) Any Milk (1) Any Sugar (1) ♦ Cinnamon Sticks (1),0026,Defense (+2),7min,"Feast of the Winter Star for data-sort-value=""400""> 400g",World Traveler - Extended,0300
+,Eggy Curry,Shrimp (2) Coconut Milk (1) Curry Powder (1) Any Egg (1),0060,Fishing (+1),9min 20s,Cooking Lesson #2,World Traveler - Extended,0350
+,Egusi Soup,Pumpkin Seeds (1) Bullhead (1) Spinach (1) Any Chili Pepper (1) ♦,0056,Defense (+4),9min 20s,Recipe Book: Sunset Savannas,World Traveler - Essential,0350
+,Enchiladas,Corn Flour (1) Any Cheese (1) ♦ Cumin Seeds (1) Chili Powder (1),0072,Speed (+1) Attack (+2),11min 40s,Cooking Lesson #3,World Traveler - Extended,0450
+,Étouffée,Crayfish (1) Wheat Flour (1) Rice (1) Hot Sauce (1),0052,None,None,Recipe Book: Comfort Food & Fare,World Traveler - Extended,0450
+,Everything Bagel,Whole-Grain Flour (1) Sesame Seeds (1) Poppy (1) Salt (1),0056,Max Energy (+50) Magnetism (+64),11min 40s,Recipe Book: Breakfast Around the World,World Traveler - Extended,0400
+,Falafel,Chickpea (2) Any Cooking Oil (1) ♦,0032,None,None,Recipe Book: The Crescent Sea,World Traveler - Extended,0200
+,Fancy Sushi Platter,Pufferfish (1) Sea Urchin (1) Aged Roe (1) Gold Ore (1) Rice (1),0050,Fishing (+4) Luck (+1),11min 40s,Sebastian (8+ ),Home Cook - Vanilla,0500
+,Farmer's Ramen,Wheat Noodles (1) Soy Sauce (1) Any Egg (1) ♦ Bamboo Shoot (1),0080,Farming (+3),7min,Recipe in a Bottle,Home Cook - Extended,0380
+,Farofa,Cassava (2) Garlic (1) Brined Olives (1) Onion (1),0030,None,None,Recipe Book: Islands of the Gem Sea,World Traveler - Extended,0130
+,Fern Salad,Fiddlehead Fern (1) Dandelion (2) Elderberries (1),0072,None,None,Recipe Book: Foggy Woodlands,World Traveler - Extended,0250
+,Fettuccine Alfredo,Semolina Noodles (1) Any Cheese (1) ♦ Garlic (1),0088,None,None,Recipe in a Bottle,Home Cook - Extended,0300
+,Fig Cookies,Fig (1) Wheat Flour (1) Any Sugar (1) ♦ Any Egg (1),0050,None,None,"Recipe Book: Cakes, Cookies & More",World Traveler - Extended,0075
+,Fig Toast,Bread (1) Fig (1) Any Soft Cheese (1) ♦,0080,None,None,Elliott (6+ ),Home Cook - Extended,0300
+,Fish 'n' Chips,Halibut (1) Potato Fries (1) Wheat Flour (1) Any Cooking Oil (1) ♦,0032,Mining (+4),11min 40s,Elliott (8+ ),Home Cook - Vanilla,0350
+,Fish Amok,Goby (1) Coconut (1) Lemongrass (1) Turmeric (1) Any Milk (1),0060,Attack (+3) Mining (+2),11min 40s,"The Queen of Sauce Around the World 27 Winter, Year 2",,The Queen of Sauce,Around the World,"27 Winter, Year 2",World Traveler - Extended,0450
+,The Queen of Sauce
+Around the World
+"27 Winter, Year 2"
+,Fish Head Curry,Red Snapper (1) Okra (1) Eggplant (1) Curry Powder (1),0120,Defense (+2) Fishing (+2),11min 40s,Cooking Lesson #2,World Traveler - Extended,0500
+,Fish Stock,Any Fish (1) Seaweed (1),0034,None,None,Recipe Book: Whispers of the Peaks,World Traveler - Extended,0165
+,Flan,Caramel (1) Any Egg (2) ♦ Any Milk (1) ♦,0086,Attack (+1) Luck (+1),7min,Recipe in a Bottle,Home Cook - Extended,0200
+,Flatbread Pizza,Wheat Flour (1) Any Soft Cheese (1) ♦ Brined Olives (1) Artichoke (1),0064,Farming (+1),16min 48s,Recipe Book: Snack Food & Street Food,World Traveler - Extended,0500
+,Flower Hotpot,Chrysanthemum (1) Albacore (1) Any Edible Mushroom (1) ♦ Fish Stock (1),0120,Fishing (+1),16min 48s,Recipe Book: Whispers of the Peaks,World Traveler - Extended,0450
+,Fluffernutter,Bread (1) Marshmallow (1) Any Nut Butter (1) ♦,0036,None,None,Recipe Book: Comfort Food & Fare,World Traveler - Extended,0300
+,Fluffy Egg Sandwich,Bread (1) Any Egg (2) Any Mayonnaise (1) ♦,0080,Magnetism (+64),11min 40s,Recipe Book: Breakfast Around the World,World Traveler - Vanilla,0200
+,Fondue,Any Cheese (1) ♦ Wine (1) Bread (1) Pickles (1),0048,None,None,Recipe in a Bottle,Home Cook - Extended,0350
+,Fried Cheese Curds,Any Cheese (1) ♦ Any Flour (1) ♦ Any Cooking Oil (1) ♦,0052,None,None,"Night Market , Day 1 data-sort-value=""100""> 100g",World Traveler - Vanilla,0250
+,Fried Lotus Root,Lotus Root (1) Shrimp (1) Seaweed (1) Any Cooking Oil (1) ♦,0032,Farming (+2),11min 40s,Desert Trader for Lotus Root (5),Home Cook - Extended,0220
+,Fried Okra,Okra (1) Any Flour (1) ♦ Any Cooking Oil (1) ♦,0032,None,None,Recipe in a Bottle,World Traveler - Extended,0200
+,Fried Pickles,Pickle Spears (1) Any Flour (1) ♦ Any Cooking Oil (1) ♦,0048,None,None,Shane (4+ ),Home Cook - Extended,0180
+,Fried Plantains,Plantain (2) Any Cooking Oil (1) ♦,0034,None,None,Recipe Book: Islands of the Gem Sea,World Traveler - Extended,0125
+,Fried Rice,Rice (1) Carrot (1) Green Peas (3) Any Egg (1) ♦ Any Cooking Oil (1) ♦,0052,None,None,Recipe in a Bottle,Home Cook - Extended,0375
+,Fried Tofu,Tofu (1) Any Cooking Oil ♦,0032,None,None,Recipe Book: Snack Food & Street Food,World Traveler - Essential,0120
+,Frosted Grapes,White Grape (1) Sugar (1),0016,None,None,Recipe Book: Snack Food & Street Food,World Traveler - Extended,0200
+,Fruit Bar,Wheat Flour (1) Cherry (1) Raisins (1),0036,None,None,Recipe Book: Snack Food & Street Food,World Traveler - Vanilla,0110
+,Fruit Leather,Pomegranate (1) Gelling Powder (1),0036,None,None,Recipe Book: Snack Food & Street Food,World Traveler - Extended,0080
+,Fruit Smoothie,Any Fruit (1) ♦ Any Milk (1) ♦,0030,Luck (+2),7min,Recipe in a Bottle,Home Cook - Vanilla,0125
+,Fruity Turnover,Any Fruit (2) ♦ Wheat Flour (1) Any Egg (1),0060,Foraging (+2),7min,"The Queen of Sauce Sweet Sensations 9 Spring, Year 1",,The Queen of Sauce,Sweet Sensations,"9 Spring, Year 1",World Traveler - Extended,0125
+,The Queen of Sauce
+Sweet Sensations
+"9 Spring, Year 1"
+,Fruitcake,Dried Fruit (1) Wheat Flour (1) Any Sugar (1) ♦ Any Egg (1) ♦,0060,Immunity (+4),16min 48s,"Feast of the Winter Star for data-sort-value=""400""> 400g",Home Cook - Vanilla,0250
+,Fry Bread,Wheat Flour (1) Oil (1),0048,None,None,Recipe Book: Foggy Woodlands,World Traveler - Extended,0250
+,Fudge,Chocolate (1) Any Butter (1) ♦ Any Sugar (1) ♦,0050,None,None,"Feast of the Winter Star for data-sort-value=""200""> 200g",World Traveler - Extended,0200
+,Fufu,Cassava (1),0020,None,None,"The Queen of Sauce Around the World 20 Spring, Year 2",,The Queen of Sauce,Around the World,"20 Spring, Year 2",World Traveler - Extended,0080
+,The Queen of Sauce
+Around the World
+"20 Spring, Year 2"
+,Fungee,Corn Flour (1) Okra (1),0040,None,None,Recipe Book: Islands of the Gem Sea,World Traveler - Extended,0250
+,Gallo Pinto,Rice (1) Pinto Beans (2) Plantain (1) Any Egg (1),0080,Mining (+3),16min 48s,"The Queen of Sauce Around the World 6 Fall, Year 1",,The Queen of Sauce,Around the World,"6 Fall, Year 1",World Traveler - Extended,0400
+,The Queen of Sauce
+Around the World
+"6 Fall, Year 1"
+,Garlic Bread,Bread (1) Any Butter (1) ♦ Garlic (1),0020,None,None,Cooking Lesson #1,World Traveler - Extended,0200
+,Garlic Naan,Wheat Flour (1) Garlic (1),0020,None,None,Recipe Book: The Crescent Sea,World Traveler - Vanilla,0075
+,Gazpacho,Tomato (1) Cucumber (1) Bread (1),0088,Farming (+2),8min 10s,Recipe Book: Highlands & Lowlands,World Traveler - Essential,0200
+,Gingerbread People,Ginger (1) Wheat Flour (1) Brown Sugar (1),0036,None,None,"Feast of the Winter Star for data-sort-value=""200""> 200g",World Traveler - Essential,0090
+,Gingersnaps,Ginger (1) Wheat Flour (1) Maple Syrup (1) Any Egg (1) ♦,0036,None,None,Penny (8+ ),Home Cook - Vanilla,0090
+,Gnocchi al Tartufo,Potato (1) Semolina Flour (1) Chives (1) Truffle (1) Any Butter (1) ♦,0120,Mining (+3) Luck (+2),16min 48s,Recipe Book: Highlands & Lowlands,World Traveler - Extended,1750
+,Goat Cheese Salad,Kale (1) Beet (1) Goat Cheese (1) Vinaigrette (1),0088,Farming (+3),11min 40s,Recipe Book: Northern Expanse,World Traveler - Vanilla,0600
+,Golden Strands,Any Egg (1) Sugar (1),0044,Crit. Chance (+20%),4min 40s,Recipe Book: Highlands & Lowlands,World Traveler - Vanilla,0150
+,Gooseberry Crumble,Gooseberry (1) Oats (3) Brown Sugar (1),0086,None,None,"Recipe Book: Cakes, Cookies & More",World Traveler - Extended,0220
+,Gotoro Cream,Any Milk (1) Any Egg (1) Elderberries (2),0064,None,None,"The Queen of Sauce Sweet Sensations 2 Summer, Year 2",,The Queen of Sauce,Sweet Sensations,"2 Summer, Year 2",World Traveler - Extended,0350
+,The Queen of Sauce
+Sweet Sensations
+"2 Summer, Year 2"
+,Graham Cracker,Wheat Flour (1) Honey (1),0036,None,None,"Adventurer's Guild for data-sort-value=""100""> 100g",Home Cook - Extended,0100
+,Granola Bowl,Oats (3) Any Yogurt (1) ♦ Any Fruit (2) ♦,0120,None,None,Recipe Book: Breakfast Around the World,World Traveler - Extended,0300
+,Grape Dumplings,Wheat Flour (1) Any Grape (1) ♦ Any Egg (1),0088,None,None,Recipe Book: Foggy Woodlands,World Traveler - Vanilla,0250
+,Gravlax,Salmon (1) Dill (1) Sea Salt (1),0040,None,None,Recipe Book: Northern Expanse,World Traveler - Extended,0300
+,Green Bean Casserole,Green Bean (3) Onion (1) Dried Mushrooms (1),0030,Farming (+2) Max Energy (+50),16min 48s,"Festival of Ice for data-sort-value=""600""> 600g",World Traveler - Essential,0200
+,Green Curry,Tilapia (1) Jalapeño (1) Coconut Milk (1) Eggplant (1),0080,Attack (+5%) Immunity (+4),14min,Cooking Lesson #2,World Traveler - Extended,0500
+,Green Fig and Saltfish,Plantain (2) Lingcod (1) Shallot (1) Garlic (1),0084,None,None,"The Queen of Sauce Around the World 20 Winter, Year 2",,The Queen of Sauce,Around the World,"20 Winter, Year 2",World Traveler - Extended,0400
+,The Queen of Sauce
+Around the World
+"20 Winter, Year 2"
+,Green Machine,Broccoli (1) Kale (1) Kiwifruit (1),0032,Max Energy (+100) Farming (+2),11min 40s,Recipe in a Bottle,World Traveler - Extended,0400
+,Green Pilaf,Rice (1) Red Onion (1) Garlic (1) Any Herb (1) ♦,0030,Speed (+1) Attack (+2),7min,Recipe Book: The Crescent Sea,World Traveler - Extended,0215
+,Grilled Cheese,Bread (1) Any Cheese (1) ♦,0036,None,None,Emily (8+ ),Home Cook - Vanilla,0150
+,Grilled Zucchini,Zucchini (3),0046,None,None,Recipe Book: Comfort Food & Fare,World Traveler - Extended,0200
+,Groundnut Stew,Peanut (2) Onion (1) Tomato (1),0048,Magnetism (+32),7min,Harvey (4+ ),Home Cook - Essential,0300
+,Gulab Jamun,Any Milk (1) Any Sugar (1) ♦ Pistachio (1) Saffron (1),0088,None,None,"The Queen of Sauce Sweet Sensations 2 Fall, Year 2",,The Queen of Sauce,Sweet Sensations,"2 Fall, Year 2",World Traveler - Extended,0600
+,The Queen of Sauce
+Sweet Sensations
+"2 Fall, Year 2"
+,Gumbo,Shrimp (4) Okra (1) Rice (1) Hot Sauce (1),0080,Speed (+1) Attack (+2),16min 48s,Recipe in a Bottle,Home Cook - Extended,0320
+,Gumdrops,Gelling Powder (1) Any Sugar (1) ♦ Lemon (1),0032,None,None,"Spirit's Eve for data-sort-value=""100""> 100g",World Traveler - Extended,0300
+,Haleem,Wheat (1) Any Egg (1) Spring Onion (1),0048,None,None,Recipe Book: The Crescent Sea,World Traveler - Vanilla,0175
+,Halloumi,Large Goat Milk (1) Large Milk (1),0080,Mining (+2),7min,Recipe Book: The Crescent Sea,World Traveler - Vanilla,0200
+,Halva,Date (1) Sesame Seeds (4) Honey (1),0032,None,None,Recipe Book: The Crescent Sea,World Traveler - Extended,0300
+,Har Gow,Rice (1) Shrimp (1) Chicken of the Woods (1),0072,None,None,Recipe Book: The Golden Delta,World Traveler - Extended,0300
+,Hard Candies,Sugar (1),0036,None,None,"Spirit's Eve for data-sort-value=""100""> 100g",World Traveler - Vanilla,0050
+,Hardtack,Any Flour (1) ♦,0012,Fishing (+2),1min 10s,Dwarf (5+ ),World Traveler - Essential,0050
+,Hasselback Potatoes,Potato (2) Salt (1) Parsley (1),0080,Defense (+1),9min 20s,Cooking Lesson #5,World Traveler - Extended,0300
+,Hearty Sautée,Bell Pepper (1) Chanterelle (1) Radish (1) Onion (1),0050,Stamina Regen. (+1/sec) Max Stamina (+100),9min 20s,Jodi (8 ),World Traveler - Essential,0120
+,Herb Cheese,Any Soft Cheese (1) ♦ Thyme (1) Rosemary (1) Chives (1),0020,None,None,Cooking Lesson #5,World Traveler - Extended,0220
+,Homemade Popcorn,Corn (1) Any Butter (1) ♦,0020,None,None,Sam (6+ ),Home Cook - Extended,0100
+,Honey Cake,Honey (2) Wheat Flour (1) Sugar (1) Any Egg (1),0036,Immunity (+3),16min 48s,Penny (2+ ),Home Cook - Essential,0200
+,Honey Walnut Shrimp,Shrimp Tempura (1) Honey (1) Walnut (1) Rice (1),0030,Fishing (+3),9min 20s,Recipe Book: The Golden Delta,World Traveler - Extended,0260
+,Horchata,Rice (1) Almond (1) Cinnamon Sticks (1),0026,None,None,"The Queen of Sauce Sweet Sensations 9 Fall, Year 2",,The Queen of Sauce,Sweet Sensations,"9 Fall, Year 2",World Traveler - Extended,0175
+,The Queen of Sauce
+Sweet Sensations
+"9 Fall, Year 2"
+,Horiatiki Salad,Cucumber (1) Lettuce (1) Brined Olives (1) Vinaigrette (1),0046,None,None,Recipe Book: The Crescent Sea,World Traveler - Essential,0110
+,Hot and Sour Soup,Pepper (1) Vinegar (1) Any Edible Mushroom (1) ♦ Bamboo Shoot (1),0090,Speed (+1) Attack (+1),9min 20s,Recipe Book: The Golden Delta,World Traveler - Extended,0250
+,Hot Chocolate,Chocolate (1) Any Milk (1) Marshmallow (1),0040,Immunity (+2),16min 48s,"Feast of the Winter Star for data-sort-value=""400""> 400g",Home Cook - Essential,0220
+,Hot Sauce,Any Chili Pepper (2) ♦ Vinegar (1) Garlic (1),0008,Speed (+2),0min 42s,"The Stardrop Saloon for data-sort-value=""100""> 100g",World Traveler - Vanilla,0300
+,Hummus,Chickpea (2) Tahini (1) Olive Oil (1),0086,None,None,Cooking Lesson #4,World Traveler - Extended,0210
+,Inarizushi,Fried Tofu (1) Rice (1),0040,Luck (+2) Max Energy (+25),5min 50s,"The Queen of Sauce Around the World 20 Summer, Year 2",,The Queen of Sauce,Around the World,"20 Summer, Year 2",World Traveler - Extended,0125
+,The Queen of Sauce
+Around the World
+"20 Summer, Year 2"
+,Injera,Buckwheat Flour (1),0020,None,None,Recipe Book: Sunset Savannas,World Traveler - Extended,0075
+,Jalapeño Loaf,Corn Flour (1) Corn (1) Jalapeño (1),0020,None,None,Recipe Book: Comfort Food & Fare,World Traveler - Extended,0200
+,Jalebi,Saffron (1) Semolina Flour (1) Any Sugar (1) ♦ Oil (1),0028,None,None,"The Queen of Sauce Sweet Sensations 16 Winter, Year 1",,The Queen of Sauce,Sweet Sensations,"16 Winter, Year 1",World Traveler - Extended,0600
+,The Queen of Sauce
+Sweet Sensations
+"16 Winter, Year 1"
+,Jammies,Jelly (1) Wheat Flour (1) Any Sugar (1) ♦ Any Egg (1),0050,None,None,"Recipe Book: Cakes, Cookies & More",World Traveler - Essential,0075
+,Japchae,Glass Noodles (1) Spinach (1) Bell Pepper (1) Shiitake (1),0056,Health Regen (+1/sec),9min 20s,"The Queen of Sauce Around the World 13 Summer, Year 1",,The Queen of Sauce,Around the World,"13 Summer, Year 1",World Traveler - Extended,0450
+,The Queen of Sauce
+Around the World
+"13 Summer, Year 1"
+,Jell-O,Gelling Powder (1) Juice (1),0050,Magnetism (+32),4min 40s,"Dance of the Moonlight Jellies for data-sort-value=""500""> 500g",Home Cook - Extended,0080
+,Jellied Compote,Lychee (1) Gelling Powder (1) Any Sugar (1) ♦,0032,None,None,Recipe in a Bottle,World Traveler - Extended,0300
+,Jelly Beans,Gelling Powder (1) Juice (1) Beeswax (1),0024,None,None,"Spirit's Eve for data-sort-value=""300""> 300g",Home Cook - Extended,0140
+,Jeweled Rice,Rice (1) Almond (1) Dried Fruit (1) Saffron (1),0120,Max Stamina (+100) Magnetism (+64),9min 20s,Recipe Book: The Crescent Sea,World Traveler - Extended,0600
+,Jjigae,Kimchi (1) Tofu (1) Chili Oil (1),0080,Defense (+2) Immunity (+4),16min 48s,Recipe Book: Whispers of the Peaks,World Traveler - Extended,0350
+,Johnnycakes,Corn Flour (1) Any Milk (1) Vanilla (1),0036,None,None,Kent (8 ),World Traveler - Essential,0175
+,Kanuchi,Pecan (3),0072,Foraging (+3),11min 40s,Recipe Book: Foggy Woodlands,World Traveler - Extended,0300
+,Kapustnica,Red Onion (1) Sauerkraut (1) Any Edible Mushroom (1) ♦,0072,None,None,Recipe Book: Northern Expanse,World Traveler - Extended,0400
+,Karantika,Chickpea (3) Any Egg (1) Cumin Seeds (1),0048,None,None,Recipe Book: Sunset Savannas,World Traveler - Extended,0300
+,Kaya Toast,Bread (1) Coconut (1) Any Butter (1) ♦,0056,None,None,Recipe Book: Breakfast Around the World,World Traveler - Extended,0300
+,Ketchup,Tomato (1) Vinegar (1) Any Sugar (1) ♦,-300,None,None,"The Stardrop Saloon for data-sort-value=""50""> 50g",Home Cook - Vanilla,0120
+,Key Lime Pie,Lime (1) Graham Cracker (1) Any Milk (1) ♦,0086,None,None,Recipe in a Bottle,Home Cook - Extended,0250
+,Khachapuri,Bread (1) Any Cheese (1) ♦ Any Egg (1),0072,None,None,Recipe Book: Northern Expanse,World Traveler - Vanilla,0300
+,Kheer,Rice (1) Any Milk (1) Dried Fruit (1) Cashew (1),0040,None,None,Recipe Book: The Crescent Sea,World Traveler - Extended,0450
+,Kimchi Ramen,Wheat Noodles (1) Fish Stock (1) Kimchi (1) Tofu (1),0120,Magnetism (+64),9min 20s,Recipe Book: Whispers of the Peaks,World Traveler - Extended,0500
+,King Cake,Almond (2) Cinnamon Sticks (1) Wheat Flour (1) Any Sugar (1) ♦ Any Egg (1),0120,Attack (+2) Mining (+4),9min 20s,"The Queen of Sauce Sweet Sensations 9 Winter, Year 1",,The Queen of Sauce,Sweet Sensations,"9 Winter, Year 1",World Traveler - Extended,0550
+,The Queen of Sauce
+Sweet Sensations
+"9 Winter, Year 1"
+,Kitsune Udon,Wheat Noodles (1) Fried Tofu (1) Seaweed (1) Any Fish,0080,Luck (+2),7min,Recipe Book: Whispers of the Peaks,World Traveler - Essential,0400
+,Knafeh,Semolina Flour (1) Any Soft Cheese (1) ♦ Rose Water (1) Any Sugar (1) ♦,0060,None,None,"Recipe Book: Cakes, Cookies & More",World Traveler - Extended,0600
+,Kokoda,Red Mullet (1) Coconut (1) Tomato (1) Lime (1),0088,Fishing (+2) Luck (+1),9min 20s,Recipe Book: Islands of the Gem Sea,World Traveler - Extended,0350
+,Koshary,Rice (1) Lentils (1) Tomato (1),0032,Stamina Regen. (+2/sec),9min 20s,Recipe Book: Sunset Savannas,World Traveler - Extended,0300
+,Ladyfingers,Any Milk (1) ♦ Wheat Flour (1) Any Sugar (1) ♦ Any Egg (1) ♦,0036,None,None,Recipe in a Bottle,Home Cook - Vanilla,0090
+,Laghman,Wheat Noodles (1) Bell Pepper (1) Eggplant (1),0092,Mining (+3),11min 40s,"The Queen of Sauce Around the World 13 Summer, Year 2",,The Queen of Sauce,Around the World,"13 Summer, Year 2",World Traveler - Extended,0300
+,The Queen of Sauce
+Around the World
+"13 Summer, Year 2"
+,Lalab,Any Leafy Green (1) ♦ Cucumber (1) Tomato (1) Shrimp Paste (1),0064,Fishing (+1),7min,Recipe Book: Islands of the Gem Sea,World Traveler - Extended,0500
+,Lamington,Chocolate (1) Coconut (1) Wheat Flour (1) Any Sugar (1) ♦ Any Egg (1),0070,None,None,"Recipe Book: Cakes, Cookies & More",World Traveler - Extended,0650
+,Laplap,Breadfruit (1) Taro Root (1) Yam (1) Coconut Milk (1),0100,Farming (+2) Foraging (+2),9min 20s,Recipe Book: Islands of the Gem Sea,World Traveler - Extended,0450
+,Leche de León,Lionfish (1) Lime (1) Celery (1),0052,Fishing (+2) Attack (+1),7min,"The Queen of Sauce Around the World 20 Fall, Year 2",,The Queen of Sauce,Around the World,"20 Fall, Year 2",World Traveler - Extended,0350
+,The Queen of Sauce
+Around the World
+"20 Fall, Year 2"
+,Leek Soup,Leek (4) Potato (1) Any Milk (1) ♦,0068,None,None,Recipe in a Bottle,Home Cook - Vanilla,0200
+,Lemon Square,Lemon (1) Wheat Flour (1) Any Sugar (1) ♦ Any Egg (1),0086,None,None,"The Queen of Sauce Sweet Sensations 23 Spring, Year 1",,The Queen of Sauce,Sweet Sensations,"23 Spring, Year 1",World Traveler - Extended,0325
+,The Queen of Sauce
+Sweet Sensations
+"23 Spring, Year 1"
+,Licorice,Licorice Root (1) Chicle Rubber (1),0036,Attack (+3),4min 40s,"Spirit's Eve for data-sort-value=""150""> 150g",World Traveler - Extended,0125
+,Lobster Roll,Bread (1) Lobster (1) Spring Onion (1) Any Mayonnaise (1) ♦,0080,Fishing (+2) Luck (+2),4min 40s,Recipe Book: Comfort Food & Fare,World Traveler - Vanilla,0600
+,Lofty Popover,Any Flour (1) ♦ Any Egg (1) Any Milk (1),0064,None,None,Recipe Book: Highlands & Lowlands,World Traveler - Vanilla,0200
+,Lokum,Rose Water (1) Pistachio (1) Gelling Powder (1) Sugar (1),0044,None,None,Desert Trader for Pistachio (10),World Traveler - Extended,0850
+,Lotus Wrapped Sticky Rice,Rice (1) Lotus (1) Shiitake (1) Soy Sauce (1),0048,None,None,"The Queen of Sauce Around the World 13 Winter, Year 2",,The Queen of Sauce,Around the World,"13 Winter, Year 2",World Traveler - Extended,0600
+,The Queen of Sauce
+Around the World
+"13 Winter, Year 2"
+,Lox and a Schmear,Whole-Grain Flour (1) Smoked Salmon (1) Cream Cheese (1) Red Onion (1),0064,None,None,Recipe in a Bottle,Home Cook - Extended,0275
+,Luk Chup,Mung Beans (4) Gelling Powder (1),0024,None,None,Recipe Book: The Golden Delta,World Traveler - Extended,0300
+,Lumberjack's Bun,Chicken of the Woods (1) Soy Sauce (1) Wheat Flour (1),0070,Foraging (+3),7min,Recipe in a Bottle,Home Cook - Extended,0200
+,Lutefisk,Pickled Fish (1) Potato (1) Green Peas (3) Any Butter (1) ♦,0100,Mining (+3) Luck (+1),14min,"The Queen of Sauce Around the World 6 Fall, Year 2",,The Queen of Sauce,Around the World,"6 Fall, Year 2",World Traveler - Extended,0500
+,The Queen of Sauce
+Around the World
+"6 Fall, Year 2"
+,Mac and Cheese,Any Cheese (1) ♦ Wheat Noodles (1),0030,Defense (+2),9min 20s,Recipe in a Bottle,Home Cook - Vanilla,0220
+,Mac and Fish Bake,Any Cheese (1) ♦ Wheat Noodles (1) Smallmouth Bass (1),0030,None,None,Recipe Book: Comfort Food & Fare,World Traveler - Vanilla,0250
+,Macaroni Salad,Wheat Noodles (1) Any Mayonnaise (1) ♦ Dill (1) Pickles (1),0046,None,None,Cooking Lesson #5,World Traveler - Extended,0200
+,Macarons,Almond (2) Wheat Flour (1) Any Egg (1) ♦ Any Sugar (1) ♦,0036,None,None,Haley (6+ ),Home Cook - Extended,0250
+,Madeleines,Almond (2) Lavender (1) Any Egg (1) Wheat Flour (1),0032,None,None,"Recipe Book: Cakes, Cookies & More",World Traveler - Extended,0450
+,Magma Mole,Rice (1) Magma Cap (1) Cocoa Pod (1),0100,Speed (+1) Energy Regen. (+2/sec),7min,Recipe Book: Foggy Woodlands,World Traveler - Essential,0600
+,Magrood,Date (2) Semolina Flour (1) Any Sugar (1) ♦,0040,None,None,Recipe Book: Sunset Savannas,World Traveler - Extended,0300
+,Malasada,Wheat Flour (1) Any Egg (1) Pineapple (1),0040,None,None,Recipe Book: Snack Food & Street Food,World Traveler - Vanilla,0400
+,Malva Pudding,Wheat Flour (1) Any Milk (1) Apricot (1),0064,None,None,Recipe Book: Sunset Savannas,World Traveler - Vanilla,0300
+,Mango Chutney,Mango (1) Ginger (1) Any Chili (1) ♦,0056,Speed (+1),4min 40s,"Ginger Island Resort for data-sort-value=""1000""> 1,000g",Home Cook - Vanilla,0220
+,Mangú,Plantain (1) Red Onion (1) Any Egg (1) Any Soft Cheese (1) ♦,0100,Max Stamina (+50),9min 20s,Recipe Book: Breakfast Around the World,World Traveler - Extended,0550
+,Mapo Tofu,Tofu (1) Peppercorn (1) Chili Oil (1),0088,Speed (+2) Defense (-1),9min 20s,Recipe Book: The Golden Delta,World Traveler - Extended,0350
+,Marmalade,Orange Zest (1) Any Sugar (1) ♦,0020,None,None,Recipe Book: Breakfast Around the World,World Traveler - Extended,0200
+,Marshmallow,Gelling Powder (1) Sugar (1),0036,Luck (+1),2min 20s,"Adventurer's Guild for data-sort-value=""100""> 100g",Home Cook - Extended,0050
+,Marshmallow Animals,Gelling Powder (1) Sugar (1),0024,None,None,"Egg Festival for data-sort-value=""300""> 300g",World Traveler - Extended,0200
+,Marshmallow Squares,Rice (1) Marshmallow (2),0028,None,None,"Recipe Book: Cakes, Cookies & More",World Traveler - Extended,0250
+,Marzipan,Almond (3) Any Sugar (1) ♦,0032,None,None,Recipe Book: Highlands & Lowlands,World Traveler - Extended,0300
+,Mascarpone Luxury,Any Milk (1) Nectarine (1) Gold Ore (1),0056,None,None,"The Queen of Sauce Sweet Sensations 16 Summer, Year 2",,The Queen of Sauce,Sweet Sensations,"16 Summer, Year 2",World Traveler - Extended,0300
+,The Queen of Sauce
+Sweet Sensations
+"16 Summer, Year 2"
+,Mashed Potatoes,Potato (3) Any Milk (1) ♦ Any Butter (1) ♦,0030,None,None,"Festival of Ice for data-sort-value=""100""> 100g",Home Cook - Extended,0250
+,Massaman Curry,Potato (1) Peanut (1) Coconut Milk (1) Curry Powder (1),0120,Luck (+1) Defense (+3),16min 48s,Cooking Lesson #2,World Traveler - Extended,0450
+,Mechouia Salad,Any Vegetable (1) ♦ Any Chili Pepper (1) ♦ Tuna (1) Any Egg (1),0100,None,None,Recipe Book: Sunset Savannas,World Traveler - Vanilla,0300
+,Melon Salad,Melon (1) Watermelon (1) Canary Melon (1) Powdermelon (1),0110,Max Energy (+50),7min,Recipe in a Bottle,World Traveler - Extended,0125
+,Melonpan,Cookie (1) Wheat Flour (1) Any Sugar (1) ♦,0020,None,None,"Recipe Book: Cakes, Cookies & More",World Traveler - Vanilla,0150
+,Meringues,Any Milk (1) Any Egg (1) Sugar (1),0028,None,None,"Flower Dance for data-sort-value=""100""> 100g",World Traveler - Vanilla,0200
+,Meunière,Any Fish (1) Any Butter (1) ♦,0030,None,None,Recipe Book: Highlands & Lowlands,World Traveler - Extended,0245
+,Mie Goreng,Wheat Noodles (1) Shrimp (1) Shallot (1) Any Egg (1),0120,None,None,Recipe Book: Islands of the Gem Sea,World Traveler - Extended,0400
+,Milk Soup,Buckwheat Noodles (1) Any Milk (1) Any Butter (1) ♦,0060,None,None,Recipe Book: Northern Expanse,World Traveler - Extended,0300
+,Mille-feuille,Vanilla (1) Wheat Flour (1) Any Milk (1) Any Sugar (1) ♦,0040,None,None,"The Queen of Sauce Sweet Sensations 23 Summer, Year 1",,The Queen of Sauce,Sweet Sensations,"23 Summer, Year 1",World Traveler - Extended,0450
+,The Queen of Sauce
+Sweet Sensations
+"23 Summer, Year 1"
+,Minestrone,Any Leafy Green (1) ♦ Any Bean (1) ♦ Semolina Noodles (1),0100,Mining (+1),9min 20s,Recipe Book: Highlands & Lowlands,World Traveler - Extended,0250
+,Mint Chutney,Cilantro (1) Mint (1) Lemon (1),0016,None,None,Recipe Book: The Crescent Sea,World Traveler - Extended,0200
+,Miso Ramen,Wheat Noodles (1) Miso Paste (1) Any Egg (1) Bok Choy (1),0080,Mining (+1) Defense (+2),16min 48s,"The Queen of Sauce Around the World 27 Spring, Year 2",,The Queen of Sauce,Around the World,"27 Spring, Year 2",World Traveler - Extended,0380
+,The Queen of Sauce
+Around the World
+"27 Spring, Year 2"
+,Miso Soup,Miso Paste (1) Tofu (1) Seaweed (1),0040,Defense (+1) Max Energy (+30),9min 20s,Sebastian (6+ ),Home Cook - Extended,0150
+,Mochi,Rice (1) Any Sugar (1) ♦,0030,None,None,Recipe in a Bottle,Home Cook - Vanilla,0100
+,Mohinga,Rice Noodles (1) Catfish (1) Shallot (1) Fish Sauce (1),0140,Fishing (+2) Defense (+2),16min 48s,"The Queen of Sauce Around the World 27 Fall, Year 2",,The Queen of Sauce,Around the World,"27 Fall, Year 2",World Traveler - Extended,0450
+,The Queen of Sauce
+Around the World
+"27 Fall, Year 2"
+,Moin Moin,Navy Beans (3) Onion (1) Crayfish (1) Any Chili Pepper (1) ♦,0088,Mining (+3),9min 20s,Recipe Book: Sunset Savannas,World Traveler - Extended,0450
+,Molten Custard Bun,Rice (1) Any Egg (1) Salt (1),0032,None,None,Recipe Book: Snack Food & Street Food,World Traveler - Essential,0250
+,Mooncake,Lotus Root (1) Mung Beans (1) Any Egg (1),0072,Luck (+2),9min 20s,"The Queen of Sauce Sweet Sensations 23 Spring, Year 2",,The Queen of Sauce,Sweet Sensations,"23 Spring, Year 2",World Traveler - Extended,0300
+,The Queen of Sauce
+Sweet Sensations
+"23 Spring, Year 2"
+,Motley Mushrooms,Any Edible Mushroom (3) ♦ Dried Mushrooms (1) Truffle Oil (1),0060,Foraging (+4),11min 40s,Pierre (8 ),World Traveler - Extended,1500
+,Mousse,Any Egg (1) Chocolate (1) Any Sugar (1) ♦,0040,None,None,"Recipe Book: Cakes, Cookies & More",World Traveler - Essential,0350
+,Mud Pie,Brownie (1) Chocolate (1) Any Sugar (1) ♦,0060,Max Stamina (+100),11min 40s,"The Queen of Sauce Sweet Sensations 16 Spring, Year 1",,The Queen of Sauce,Sweet Sensations,"16 Spring, Year 1",World Traveler - Extended,0400
+,The Queen of Sauce
+Sweet Sensations
+"16 Spring, Year 1"
+,Muhammara,Bell Pepper (1) Walnut (3) Pomegranate (1),0024,None,None,Recipe Book: The Crescent Sea,World Traveler - Extended,0450
+,Mushroom Burger,Bread (1) Shiitake (1) Lettuce (1) Any Soft Cheese (1) ♦,0140,Foraging (+3) Mining (+1),9min 20s,Leah (6+ ),Home Cook - Extended,0250
+,Mushroom Soup,Common Mushroom (1) Shiitake (1) Any Milk (1) Fennel (1),0040,None,None,"Festival of Ice for data-sort-value=""200""> 200g",World Traveler - Extended,0350
+,Mustard,Mustard Seeds (1) Vinegar (1),-300,None,None,"The Stardrop Saloon on Sundays for data-sort-value=""50""> 50g",World Traveler - Extended,0120
+,Nachos and Cheese,Tortilla (1) Any Cheese (1) ♦,0054,None,None,"Night Market , Day 2 data-sort-value=""200""> 200g",Home Cook - Vanilla,0120
+,Namul,Mustard Greens (1) Beansprouts (1) Perilla Leaves (1) Fennel (1),0064,None,None,"The Queen of Sauce Around the World 27 Summer, Year 2",,The Queen of Sauce,Around the World,"27 Summer, Year 2",World Traveler - Extended,0450
+,The Queen of Sauce
+Around the World
+"27 Summer, Year 2"
+,Nasi Goreng,Rice (1) Soy Sauce (1) Any Egg (1) Pickles (1) Any Cooking Oil (1) ♦,0064,None,None,"The Queen of Sauce Around the World 6 Summer, Year 2",,The Queen of Sauce,Around the World,"6 Summer, Year 2",World Traveler - Extended,0500
+,The Queen of Sauce
+Around the World
+"6 Summer, Year 2"
+,Natto,Soybeans (4),0016,Knockback (+20%),7min,Recipe Book: Breakfast Around the World,World Traveler - Essential,0200
+,Nectar,Any Fruit (1) ♦ Honey (1),0026,Farming (+2) Luck (+1),7min,Island Trader for Pineapple (10),Home Cook - Vanilla,0125
+,Nigiri,Any Fish (1) Rice (1),0040,None,None,Recipe Book: Whispers of the Peaks,World Traveler - Vanilla,0080
+,Nougat,Pistachio (1) Tahini (1) Any Sugar (1) ♦,0050,None,None,Cooking Lesson #4,World Traveler - Extended,0200
+,Nut Butter Cups,Chocolate (1) Any Nut Butter (1) ♦,0036,None,None,"Spirit's Eve for data-sort-value=""140""> 140g",Home Cook - Extended,0150
+,Oatmeal,Oats (3) Any Milk (1) ♦ Brown Sugar (1) Banana (1),0048,None,None,"Marnie's Ranch for data-sort-value=""100""> 100g",Home Cook - Extended,0250
+,Octopus Curry,Octopus (1) Eggplant (1) Coconut Milk (1) Saffron (1),0130,Fishing (+2) Max Energy (+30),9min 20s,Recipe Book: Sunset Savannas,World Traveler - Extended,0700
+,Oden Hotpot,Any Fish (1) Any Egg (1) Daikon (1) Lotus Root (1) Fish Stock (1),0080,Fishing (+2) Stamina Regen. (+1/sec),9min 20s,"The Queen of Sauce Around the World 13 Spring, Year 2",,The Queen of Sauce,Around the World,"13 Spring, Year 2",World Traveler - Extended,0300
+,The Queen of Sauce
+Around the World
+"13 Spring, Year 2"
+,Okra Soup,Okra (1) Yam (1) Palm Oil (1),0080,None,None,Sandy (3+ ),Home Cook - Extended,0225
+,Olive Rice,Rice (1) Brined Olives (1) Marjoram (1),0088,Magnetism (+64),9min 20s,Recipe Book: The Golden Delta,World Traveler - Extended,0400
+,Omurice,Any Egg (1) ♦ Rice (1) Ketchup (1),0030,Defense (+3),9min 20s,Alex (8+ ),Home Cook - Vanilla,0350
+,One Man Thousand,Sardine (10) Shrimp (2) Any Chili Pepper (1) ♦,0080,Fishing (+4) Stamina Regen. (+1/sec),9min 20s,"The Queen of Sauce Around the World 13 Fall, Year 1",,The Queen of Sauce,Around the World,"13 Fall, Year 1",World Traveler - Extended,0300
+,The Queen of Sauce
+Around the World
+"13 Fall, Year 1"
+,Onigiri,Rice (1) Seaweed (1) Umeboshi (1),0020,Attack (+1),3min 30s,Recipe Book: Whispers of the Peaks,World Traveler - Extended,0125
+,Onion Rings,Onion (2) Any Flour (1) ♦ Any Cooking Oil (1) ♦,0040,None,None,Recipe Book: Snack Food & Street Food,World Traveler - Essential,0250
+,Oyster Sauce,Oyster (1) Salt (1),-300,None,None,Willy (8 ),World Traveler - Essential,0200
+,Oyster Sauce Crab,Crab (1) Oyster Sauce (1),0050,Fishing (+4),11min 40s,Willy (8 ),World Traveler - Essential,0320
+,Oysters Mignonette,Oyster (4) Shallot (1) Vinegar (1),0060,Defense (+3),14min,Recipe Book: Highlands & Lowlands,World Traveler - Extended,0500
+,Pad Prinat,Rice Noodles (1) Any Egg (1) ♦ Tofu (1) Fish Sauce (1) Chives (1),0060,Luck (+2) Fishing (+1),16min 48s,Maru (6+ ),Home Cook - Extended,0470
+,Palak Paneer,Spinach (1) Any Cheese (1) ♦ Curry Powder (1),0088,None,None,Recipe Book: The Crescent Sea,World Traveler - Extended,0500
+,Palm Nut Soup,Palm Nut (3) Smoked Fish (1) Shallot (1),0068,Mining (+1),11min 40s,Sandy (5+ ),Home Cook - Extended,0260
+,Pani Popo,Bread (1) Coconut Milk (1) Any Sugar (1) ♦,0040,None,None,Recipe Book: Islands of the Gem Sea,World Traveler - Extended,0300
+,Paniki Stew,Bat Wing (4) Curry Powder (1) Coconut Milk (1),0056,Attack (+3) Crit. Chance (+1.25x),7min,"The Queen of Sauce Around the World 20 Fall, Year 1",,The Queen of Sauce,Around the World,"20 Fall, Year 1",World Traveler - Extended,0350
+,The Queen of Sauce
+Around the World
+"20 Fall, Year 1"
+,Panipuri,Semolina Flour (1) Potato (1) Cilantro (1) Curry Powder (1),0088,None,None,Recipe Book: Snack Food & Street Food,World Traveler - Extended,0450
+,Panna Cotta,Any Milk (1) Yuzu (1) Gelling Powder (1),0068,None,None,Recipe Book: Highlands & Lowlands,World Traveler - Extended,0300
+,Panta Bhat,Rice (1) Shad (1) Any Chili Pepper (1) ♦ Pickles (1),0080,Defense (+2) Stamina Regen. (+2/sec),7min,Recipe Book: The Crescent Sea,World Traveler - Vanilla,0300
+,Papadzules,Tortilla (1) Any Egg (1) Roasted Pumpkin Seeds (1) Tomato (1),0120,None,None,Recipe Book: Foggy Woodlands,World Traveler - Extended,0400
+,Papanasi,Wheat Flour (1) Any Soft Cheese (1) ♦ Any Milk (1) Jelly (1),0044,None,None,Recipe Book: Northern Expanse,World Traveler - Vanilla,0300
+,Pasta Primavera,Wheat Noodles (1) Green Bean (1) Asparagus (1) Any Soft Cheese (1) ♦,0080,None,None,Recipe Book: Comfort Food & Fare,World Traveler - Extended,0550
+,Pavlova,Kiwifruit (1) Strawberry (1) Any Milk (1) Any Sugar (1) ♦,0086,None,None,"The Queen of Sauce Sweet Sensations 9 Summer, Year 1",,The Queen of Sauce,Sweet Sensations,"9 Summer, Year 1",World Traveler - Extended,0300
+,The Queen of Sauce
+Sweet Sensations
+"9 Summer, Year 1"
+,PB&J Sandwich,Bread (1) Jelly (1) Any Nut Butter (1) ♦,0030,Farming (+1) Luck (+1),5min 50s,Farming Level (4),Home Cook - Extended,0070
+,Peach Crisp,Peach (1) Any Sugar (1) ♦ Wheat Flour (1),0040,None,None,"Recipe Book: Cakes, Cookies & More",World Traveler - Vanilla,0200
+,Pecan Brittle,Pecan (2) Any Sugar (1) ♦,0024,Foraging (+1),9min 20s,"Recipe Book: Cakes, Cookies & More",World Traveler - Extended,0300
+,Pecan Pie,Pecan (1) Wheat Flour (1) Any Butter (1) ♦ Brown Sugar (1),0086,Luck (+2),11min 40s,"Festival of Ice for data-sort-value=""400""> 400g",World Traveler - Extended,0225
+,Penne all'Arrabbiatta,Semolina Noodles (1) Tomato (1) Hot Pepper (1) Basil (1),0030,Defense (+2) Speed (+1),8min 10s,Shane (5+ ),Home Cook - Extended,0300
+,Pepper Soup,Tiger Trout (1) Any Chili Pepper (1) ♦ Basil (1) Nutmeg (1),0048,Speed (+1) Crit. Chance (+1.5x),16min 48s,"The Queen of Sauce Around the World 6 Spring, Year 3",,The Queen of Sauce,Around the World,"6 Spring, Year 3",World Traveler - Extended,0400
+,The Queen of Sauce
+Around the World
+"6 Spring, Year 3"
+,Peppermint Candy,Mint (1) Any Sugar (1) ♦,0036,None,None,"Festival of Ice for data-sort-value=""100""> 100g",World Traveler - Extended,0125
+,Perilla Kimchi,Perilla Leaves (2) Any Chili Pepper (1) ♦,0032,None,None,Recipe Book: Whispers of the Peaks,World Traveler - Extended,0150
+,Pesto,Pine Nuts (3) Any Cheese (1) ♦ Basil (1) Garlic (1),0012,None,None,Cooking Lesson #1,World Traveler - Extended,0350
+,Pickled Rind,Watermelon (1) Vinegar (1),0020,None,None,Recipe Book: Comfort Food & Fare,World Traveler - Essential,0200
+,Pierogi,Wheat Flour (1) Any Cheese (1) ♦ Potato (1),0030,None,None,Recipe Book: Northern Expanse,World Traveler - Vanilla,0260
+,Pineapple Cake,Pineapple (1) Wheat Flour (1) Any Sugar (1) ♦ Any Egg (1),0030,None,None,"The Queen of Sauce Sweet Sensations 9 Summer, Year 2",,The Queen of Sauce,Sweet Sensations,"9 Summer, Year 2",World Traveler - Extended,0400
+,The Queen of Sauce
+Sweet Sensations
+"9 Summer, Year 2"
+,Pineapple Pizza,Wheat Flour (1) Any Cheese (1) ♦ Pineapple (1),0060,None,None,Shane (8+ ),Home Cook - Vanilla,0300
+,Pineapple Upside-Down Cake,Pineapple (1) Cherry (2) Wheat Flour (1) Any Sugar (1) ♦ Any Egg (1),0080,None,None,Evelyn (8+ ),World Traveler - Vanilla,0500
+,Pink Drink,Coconut Milk (1) Hibiscus (1) Raspberry (1),0040,Farming (+2) Foraging (+2),11min 40s,Recipe in a Bottle,Home Cook - Extended,0200
+,Pita,Wheat Flour (1),0020,None,None,Recipe Book: The Crescent Sea,World Traveler - Essential,0075
+,Pita Chips,Pita (1) Tzatziki (1),0032,None,None,Recipe Book: The Crescent Sea,World Traveler - Extended,0400
+,Pizza Rolls,Wheat Flour (1) Tomato (1) Any Cheese (1) ♦,0056,None,None,Recipe Book: Snack Food & Street Food,World Traveler - Vanilla,0250
+,Plowman's Platter,Orange (1) Grape (2) Any Cheese (1) ♦ Bread (1),0080,Farming (+3),14min,Farming Level (8),Home Cook - Vanilla,0320
+,Poached Pear,Pear (1) Honey (1),0050,None,None,Haley (2+ ),Home Cook - Essential,0200
+,Poke Bowl,Any Fish (1) ♦ Any Vegetable (1) ♦ Rice (1),0088,Fishing (+2) Luck (+2),9min 20s,Fishing Level (6),Home Cook - Vanilla,0180
+,Polenta,Corn Flour (1) Tomato (1) Basil (1),0064,None,None,Recipe Book: Highlands & Lowlands,World Traveler - Essential,0250
+,Porridge,Any Grain (3) ♦ Any Milk (1),0060,Max Stamina (+50),11min 40s,Recipe Book: Northern Expanse,World Traveler - Vanilla,0150
+,Potato Bread,Potato (2),0056,None,None,Robin (8+ ),World Traveler - Vanilla,0150
+,Potato Fries,Potato (2) Any Cooking Oil (1) ♦,0052,None,None,Recipe in a Bottle,Home Cook - Vanilla,0175
+,Potato Pancakes,Potato (1) Onion (1),0036,None,None,Recipe Book: Comfort Food & Fare,World Traveler - Extended,0115
+,Potato Salad,Potato (1) Spring Onion (1) Any Mayonnaise (1) ♦,0046,None,None,Recipe Book: Comfort Food & Fare,World Traveler - Vanilla,0150
+,Potatoes au Gratin,Potato (2) Any Milk (1) Any Cheese (1) ♦,0088,Stamina Regen. (+1/sec) Defense (+2),11min 40s,Recipe Book: Comfort Food & Fare,World Traveler - Vanilla,0300
+,Pounded Yam,Yam (3),0020,None,None,Recipe Book: Sunset Savannas,World Traveler - Vanilla,0250
+,Powder Shake,Powdermelon (1) Any Yogurt (1) ♦ Any Sugar (1) ♦,0040,Crit. Chance (+2x),7min,Recipe in a Bottle,World Traveler - Extended,0400
+,Princess Cake,Jelly (1) Marzipan (1) Wheat Flour (1) Any Sugar (1) ♦ Any Egg (1),0060,Immunity (+4) Magnetism (+64),11min 40s,"The Queen of Sauce Sweet Sensations 23 Fall, Year 1",,The Queen of Sauce,Sweet Sensations,"23 Fall, Year 1",World Traveler - Extended,1000
+,The Queen of Sauce
+Sweet Sensations
+"23 Fall, Year 1"
+,Pumpkin Bite,Cream Cheese (1) Pumpkin (1) Nutmeg (1) Graham Cracker (2) Lemon (1),0072,Foraging (+3),14min,"Festival of Ice for data-sort-value=""200""> 200g",World Traveler - Extended,0750
+,Pupusas,Corn Flour (1) Cactus Fruit (1) Any Cooking Oil (1) ♦,0020,Foraging (+2) Attack (+1),9min 20s,Recipe Book: Foggy Woodlands,World Traveler - Vanilla,0200
+,Qurutob,Wheat Flour (1) Plain Yogurt (1) Cucumber (1) Onion (1),0120,None,None,Recipe Book: The Golden Delta,World Traveler - Extended,0600
+,Raccoon Soba,Buckwheat Noodles (1) Shrimp Tempura (1) Spring Onion (1) Fiddlehead Fern (1),0080,Foraging (+4),9min 20s,Recipe Book: Whispers of the Peaks,World Traveler - Extended,0300
+,Radish Cake,Daikon (1) Rice (1),0072,None,None,Recipe Book: Snack Food & Street Food,World Traveler - Extended,0250
+,Rainbow Cake,Prismatic Shard (1) Wheat Flour (1) Any Sugar (1) ♦ Any Milk (1) ♦ Any Egg (1) ♦,0200,Speed (+1) Attack (+3) Defense (+10),14min,Wizard (8+ ),Home Cook - Vanilla,3000
+,Raisin Bread,Raisins (1) Black Currants (1) Any Flour (1) ♦,0088,None,None,Recipe in a Bottle,World Traveler - Extended,0300
+,Ratatouille,Summer Squash (1) Eggplant (1) Tomato (1) Olive Oil (1),0150,Attack (+3) Mining (+2),11min 40s,Leah (4+ ),Home Cook - Essential,0250
+,Red-Red,Navy Beans (3) Plantain (1) Any Chili Pepper (1) ♦ Palm Oil (1),0090,Speed (+1) Attack (+1),9min 20s,Recipe Book: Sunset Savannas,World Traveler - Extended,0500
+,Refried Beans,Pinto Beans (3) Any Cooking Oil (1) ♦,0030,Max Stamina (+30),14min,Cooking Lesson #3,World Traveler - Extended,0170
+,Rice and Beans,Rice (1) Any Bean (1) ♦ Any Vegetable (1) ♦,0092,None,None,Recipe Book: Islands of the Gem Sea,World Traveler - Extended,0250
+,Rice Cakes,Rice (1),0032,None,None,Recipe Book: The Golden Delta,World Traveler - Essential,0100
+,River's Harvest,Salmon (1) Spice Berry (1) Hazelnut (2) Sage (1),0120,Fishing (+2) Foraging (+1),10min 30s,Recipe Book: Foggy Woodlands,World Traveler - Extended,0650
+,Riz Gras,Rice (1) Perch (1) Carrot (1) Red Cabbage (1),0088,Luck (+3),7min,Recipe Book: Sunset Savannas,World Traveler - Vanilla,0350
+,Roasted Breadfruit,Breadfruit (1) Salt (1),0072,Farming (+1),4min 40s,Recipe Book: Islands of the Gem Sea,World Traveler - Extended,0250
+,Rock Candy Fruit,Strawberry (1) Kiwifruit (1) Grape (1) Sugar (1),0032,Mining (+2) Defense (+2),7min,Recipe Book: Snack Food & Street Food,World Traveler - Extended,0750
+,Roll Cake,Chocolate (1) Wheat Flour (1) Any Sugar (1) ♦ Any Egg (1),0030,None,None,"The Queen of Sauce Sweet Sensations 9 Winter, Year 2",,The Queen of Sauce,Sweet Sensations,"9 Winter, Year 2",World Traveler - Extended,0400
+,The Queen of Sauce
+Sweet Sensations
+"9 Winter, Year 2"
+,Root Beer,Licorice Root (1) Any Sugar (1) ♦,0024,Attack (+5%),9min 20s,"Stardew Valley Fair for data-sort-value=""100""> 100",World Traveler - Extended,0200
+,Rose Drink,Any Milk (1) Rose Water (1),0040,Immunity (+4),9min 20s,Recipe Book: The Crescent Sea,World Traveler - Extended,0400
+,Rose Water,Any Rose (1) ♦,0020,None,None,Recipe Book: The Crescent Sea,World Traveler - Extended,0350
+,Royal Honey Toast,Royal Jelly (1) Ancient Fruit (1) Bread (1) Star Shards (1),0040,Luck (+5) Crit. Chance (+50%) Crit. Power (+20%),9min 20s,Reward for completing The Wizard's Wonder,Home Cook - Extended,2500
+,Rustic Chorba,Any Root Vegetable (1) ♦ Any Bean (1) ♦ Tomato (1) Any Chili Pepper (1) ♦,0056,Mining (+3),16min 48s,Recipe Book: The Crescent Sea,World Traveler - Extended,0450
+,S'more,Graham Cracker (2) Marshmallow (1) Chocolate (1),0050,Attack (+1) Defense (+2),5min 50s,"Adventurer's Guild for data-sort-value=""800""> 800g",Home Cook - Extended,0200
+,Sachertorte,Chocolate (1) Raspberry (1) Wheat Flour (1) Any Sugar (1) ♦,0100,None,None,"The Queen of Sauce Sweet Sensations 23 Summer, Year 2",,The Queen of Sauce,Sweet Sensations,"23 Summer, Year 2",World Traveler - Extended,0400
+,The Queen of Sauce
+Sweet Sensations
+"23 Summer, Year 2"
+,Saimin,Wheat Noodles (1) Bok Choy (1) Fish Stock (1) Spring Onion (1),0048,Health Regen (+1/sec),7min,Recipe Book: Islands of the Gem Sea,World Traveler - Vanilla,0250
+,Salad Rolls,Cilantro (1) Shrimp (1) Rice Noodles (1),0046,Farming (+1),7min,Recipe in a Bottle,Home Cook - Extended,0320
+,Salmon Béarnaise,Salmon (1) Any Egg (1) Shallot (1) Tarragon (1),0100,None,None,Recipe Book: Highlands & Lowlands,World Traveler - Extended,0600
+,Salmon Chowder,Salmon (1) Potato (1) Any Milk (1) Dill (1),0040,Fishing (+2),16min 48s,Recipe Book: Northern Expanse,World Traveler - Extended,0450
+,Salt and Vinegar Chips,Potato (1) Salt (1) Vinegar (1),0020,None,None,"Night Market , Day 1 data-sort-value=""100""> 100g",Home Cook - Essential,0100
+,Salt-Grilled Fish,Any Fish (1) ♦ Sea Salt (1),0030,Fishing (+1),3min 30s,Recipe in a Bottle,Home Cook - Vanilla,0060
+,Samosas,Potato (1) Green Peas (3) Wheat Flour (1) Any Cooking Oil (1) ♦,0030,Defense (+2) Max Energy (+60),9min 20s,"The Queen of Sauce Around the World 20 Summer, Year 1",,The Queen of Sauce,Around the World,"20 Summer, Year 1",World Traveler - Extended,0200
+,The Queen of Sauce
+Around the World
+"20 Summer, Year 1"
+,Sandwich Cookies,Chocolate (1) Wheat Flour (1) Any Sugar (1) ♦,0036,None,None,Sam (2+ ),Home Cook - Essential,0210
+,Satay,Any Meat (1) ♦ Peanut (2) Any Cooking Oil (1) ♦,0080,None,None,Maru (4+ ),Home Cook - Essential,0180
+,Scallion Pancake,Spring Onion (3) Wheat Flour (1) Any Cooking Oil (1) ♦,0068,None,None,"Night Market , Day 3 data-sort-value=""200""> 200g",Home Cook - Vanilla,0250
+,Scarpaccia,Zucchini (1) Summer Squash (1) Corn Flour (1),0072,Attack (+2),9min 20s,Recipe Book: Highlands & Lowlands,World Traveler - Essential,0300
+,Scone,Dried Fruit (1) Wheat Flour (1) Any Sugar ♦ Any Egg (1),0070,None,None,Recipe Book: Breakfast Around the World,World Traveler - Vanilla,0175
+,Scorched Rice,Rice (1) Any Cooking Oil (1) ♦ Pickles (1),0056,None,None,Leo (10 ),World Traveler - Vanilla,0250
+,Seafood Boil,Crab (1) Shrimp (2) Corn (1) Potato (1),0150,Fishing (+3) Magnetism (+64),9min 20s,Demetrius (8 ),World Traveler - Vanilla,0400
+,Seafood Paella,Rice (1) Mussel (2) Shrimp (1) Saffron (1),0120,Defense (+2),11min 40s,"The Queen of Sauce Around the World 13 Winter, Year 1",,The Queen of Sauce,Around the World,"13 Winter, Year 1",World Traveler - Extended,0700
+,The Queen of Sauce
+Around the World
+"13 Winter, Year 1"
+,Seared Sunflower,Sunflower (2) Any Cooking Oil (1) ♦,0048,Farming (+1),7min,Recipe Book: Foggy Woodlands,World Traveler - Extended,0150
+,Seaweed Chips,Seaweed (1),0020,None,None,"Night Market , Day 2 data-sort-value=""100""> 100g",Home Cook - Vanilla,0040
+,Sesame Crackers,Sesame Seeds (3) Sesame Oil (1) Rice (1),0032,None,None,Recipe Book: Snack Food & Street Food,World Traveler - Extended,0300
+,Shakshouka,Tomato (1) Onion (1) Bell Pepper (1) Any Egg (1),0072,Defense (+2),9min 20s,Harvey (2+ ),Home Cook - Essential,0300
+,Shortbread Cookies,Wheat Flour (1) Any Butter (1) ♦ Any Egg (1),0044,None,None,"Feast of the Winter Star for data-sort-value=""400""> 400g",World Traveler - Extended,0300
+,Shrimp and Grits,Corn (1) Shrimp (1) Any Butter (1) ♦,0048,None,None,Recipe Book: Comfort Food & Fare,World Traveler - Extended,0300
+,Shrimp Fried Rice,Rice (1) Shrimp (1) Any Egg (1) Any Chili Pepper (1) ♦ Any Cooking Oil (1) ♦,0030,None,None,Recipe Book: The Golden Delta,World Traveler - Vanilla,0370
+,Shrimp Tempura,Shrimp (1) Wheat Flour Any Cooking Oil (1) ♦,0032,None,None,Recipe Book: Whispers of the Peaks,World Traveler - Vanilla,0250
+,Skyr,Plain Yogurt (2),0070,None,None,Recipe Book: Northern Expanse,World Traveler - Extended,0300
+,Smothered Waffles,Waffles (1) Any Butter (1) ♦ Raspberry (2) Maple Syrup (1),0050,None,None,Recipe Book: Breakfast Around the World,World Traveler - Extended,0320
+,Snail Noodles,Glass Noodles (1) Snail (3) Bamboo Shoot (1) Chicken of the Woods (1) Chili Oil (1),0060,Farming (+4),11min 40s,Recipe Book: The Golden Delta,World Traveler - Extended,0600
+,Soft Pretzel,Wheat Flour (1) Salt (1),0020,Defense (+1),9min 20s,"Night Market , Day 1 data-sort-value=""200""> 200g",Home Cook - Vanilla,0125
+,Sopapillas,Wheat Flour (1) Cinnamon Sticks (1) Any Sugar (1) ♦,0032,None,None,"The Queen of Sauce Sweet Sensations 16 Fall, Year 1",,The Queen of Sauce,Sweet Sensations,"16 Fall, Year 1",World Traveler - Extended,0300
+,The Queen of Sauce
+Sweet Sensations
+"16 Fall, Year 1"
+,Soufflé,Wheat Flour (1) Any Egg (1) Lemon (1),0070,None,None,"The Queen of Sauce Sweet Sensations 16 Spring, Year 2",,The Queen of Sauce,Sweet Sensations,"16 Spring, Year 2",World Traveler - Extended,0275
+,The Queen of Sauce
+Sweet Sensations
+"16 Spring, Year 2"
+,Soup Curry,Any Vegetable (3) ♦ Shiitake (1) Fish Stock (1) Curry Powder (1),0120,Knockback (+50%) Defense (+2),11min 40s,Recipe Book: Whispers of the Peaks,World Traveler - Extended,0450
+,Sour Cherry Pie,Cherry (1) Hazelnut (2) Any Sugar (1) ♦,0086,None,None,"Recipe Book: Cakes, Cookies & More",World Traveler - Vanilla,0225
+,Sour Fish Soup,Catfish (1) Pineapple (1),0090,Fishing (+1),11min 40s,Recipe Book: The Golden Delta,World Traveler - Vanilla,0350
+,Sour Shchi,Sauerkraut (1) Any Root Vegetable (1) ♦ Any Edible Mushroom (1) ♦ Garlic (1),0048,Defense (+1),16min 48s,Recipe Book: Northern Expanse,World Traveler - Extended,0450
+,Spätzle,Any Egg (1) Wheat Flour (1),0034,None,None,Recipe Book: Highlands & Lowlands,World Traveler - Vanilla,0260
+,Spiced Carrot Cake,Carrot (2) Wheat Flour (1) Spice Berry (1) Any Sugar (1) ♦,0060,Farming (+2),11min 40s,Haley (8+ ),Home Cook - Vanilla,0250
+,Spicy Fruit Spear,Cantaloupe (1) Honeydew (1) Chili Powder (1),0048,Speed (+0.5),9min 20s,Recipe Book: Islands of the Gem Sea,World Traveler - Extended,0350
+,Spicy Papaya Salad,Papaya (1) Lime (1) Any Chili Pepper (1) ♦ Fish Sauce (1),0046,Speed (+1) Luck (+2),9min 20s,Recipe Book: The Golden Delta,World Traveler - Extended,0115
+,Spinach Dip,Spinach (1) Any Milk (1) ♦,0052,None,None,Recipe in a Bottle,Home Cook - Extended,0150
+,Spinach Quiche,Any Cheese (1) ♦ Spinach (1) Any Egg (1),0070,None,None,Alex (2+ ),Home Cook - Essential,0325
+,Spinach Tortellini,Semolina Flour (1) Spinach (1) Any Egg (1) Parsley (1),0030,Farming (+3),16min 48s,Recipe Book: Highlands & Lowlands,World Traveler - Extended,0400
+,Split Pea Soup,Green Peas (3) Broth (1),0048,None,None,Recipe Book: Northern Expanse,World Traveler - Extended,0250
+,Spring Rolls,Cabbage (1) Carrot (1) Wheat Flour (1) Any Cooking Oil (1) ♦,0032,Foraging (+2),14min,Recipe Book: Snack Food & Street Food,World Traveler - Extended,0240
+,Spring Salad,Any Leafy Green (1) ♦ Cucumber (1) Quinoa (1) Vinaigrette (1),0046,Farming (+3),16min 48s,Recipe in a Bottle,World Traveler - Extended,0260
+,Spring Salmagundi,Cantaloupe (1) Apricot (1) Woodskip (1) Vinegar (1),0120,Foraging (+2) Fishing (+1) Luck (+1),16min 48s,"Flower Dance for data-sort-value=""300""> 300g",Home Cook - Extended,0500
+,Starmite Toast,Bread (1) Starmite (1),0088,Crit. Chance (+1.25x),7min,Recipe Book: Breakfast Around the World,World Traveler - Extended,0300
+,Steamed Bamboo Shoots,Bamboo Shoot (2),0024,Foraging (+1),4min 40s,Island Trader for Bamboo Shoot (10),World Traveler - Extended,0150
+,Steckerlfisch,Any Fish (1) ♦ Wood (1),0034,Fishing (+1),3min 30s,"Luau for data-sort-value=""50""> 50g",Home Cook - Vanilla,0070
+,Sticky Toffee Pudding,Wheat Flour (1) Any Milk (1) Toffee (1) Date (1),0048,None,None,"The Queen of Sauce Sweet Sensations 23 Fall, Year 2",,The Queen of Sauce,Sweet Sensations,"23 Fall, Year 2",World Traveler - Extended,0450
+,The Queen of Sauce
+Sweet Sensations
+"23 Fall, Year 2"
+,Strawberry Drink,Strawberry (1) Tea Leaves (1) Maple Syrup (1),0040,Speed (+0.5) Max Energy (+50),7min,Recipe Book: Foggy Woodlands,World Traveler - Essential,0350
+,Strawberry Shortcake,Strawberry (2) Wheat Flour (1) Any Sugar (1) ♦ Any Egg (1),0088,None,None,Jas (8 ),World Traveler - Essential,0500
+,Street Corn,Corn (1) Any Butter (1) ♦ Any Soft Cheese (1) ♦ Chili Powder (1),0046,Attack (+2),11min 40s,Recipe Book: Snack Food & Street Food,World Traveler - Extended,0450
+,Stroganina,Ice Pip (1),0036,Fishing (+2) Luck (+3),9min 20s,Recipe Book: Northern Expanse,World Traveler - Essential,0750
+,Strudel,Apple (1) Wheat Flour (1) Any Sugar (1) ♦ Any Egg (1),0030,None,None,"Recipe Book: Cakes, Cookies & More",World Traveler - Extended,0350
+,Stuffed Mushrooms,Any Edible Mushroom (1) ♦ Bread (1) Crab (1) Any Cooking Oil (1) ♦,0092,Foraging (+2) Fishing (+2),9min 20s,Pam (8+ ),World Traveler - Vanilla,0350
+,Stuffed Peppers,Bell Pepper (2) Any Cheese (1) ♦ Bread (1),0080,None,None,Recipe in a Bottle,Home Cook - Essential,0220
+,Succotash,Navy Beans (3) Corn (1) Tomato (1),0046,Farming (+2),9min 20s,Recipe Book: Foggy Woodlands,World Traveler - Extended,0270
+,Sugarcane Shake,Sugarcane (1) Coconut (1),0032,Farming (+1),7min,"Luau for data-sort-value=""200""> 200g",Home Cook - Essential,0160
+,Sugared Grapefruit,Grapefruit (1) Any Sugar (1) ♦,0024,None,None,Recipe Book: Breakfast Around the World,World Traveler - Extended,0200
+,Sunrise Toast,Bread (1) Any Egg (1) ♦ Any Milk (1) ♦ Cinnamon Sticks (1),0036,Defense (+2),9min 20s,Recipe in a Bottle,Home Cook - Extended,0320
+,Sweet Crêpes,Salmonberry (2) Wheat Flour (1) Any Egg (1) Any Milk (1),0070,None,None,Recipe Book: Breakfast Around the World,World Traveler - Vanilla,0120
+,Sweet Pilaf,Rice (1) Cashew (1) Ginger (1) Rose Water (1),0080,None,None,Recipe Book: The Crescent Sea,World Traveler - Extended,0400
+,Sweet Potato Casserole,Sweet Potato (1) Marshmallow (2) Walnut (1),0030,Farming (+2) Immunity (+2),16min 48s,"Festival of Ice for data-sort-value=""200""> 200g",World Traveler - Extended,0250
+,Sweet Potato Fries,Sweet Potato (1) Any Cooking Oil (1) ♦,0052,None,None,Recipe Book: Snack Food & Street Food,World Traveler - Extended,0175
+,Switchel,Ginger (1) Vinegar (1) Maple Syrup (1),0056,Farming (+3),14min,Recipe Book: Islands of the Gem Sea,World Traveler - Vanilla,0300
+,Tabbouleh,Parsley (1) Mint (1) Tomato (1) Onion (1),0016,None,None,Recipe Book: The Crescent Sea,World Traveler - Extended,0500
+,Taffy,Sugar (2),0036,None,None,"Spirit's Eve for data-sort-value=""100""> 100g",World Traveler - Vanilla,0050
+,Tahini,Sesame Seeds (3),0016,None,None,Cooking Lesson #4,World Traveler - Extended,0100
+,Taiyaki,Wheat Flour (1) Adzuki Bean (1) Any Sugar (1) ♦,0070,Mining (+2),7min,Recipe Book: Snack Food & Street Food,World Traveler - Extended,0220
+,Takoyaki,Octopus (1) Wheat Flour (1) Spring Onion (1) Any Mayonnaise (1) ♦,0034,Luck (+3),11min 40s,"Night Market , Day 3 data-sort-value=""800""> 800g",Home Cook - Vanilla,0250
+,Tapioca Pudding,Cassava (1) Coconut Milk (1),0032,None,None,Recipe Book: Comfort Food & Fare,World Traveler - Extended,0250
+,Tarkhuna,Tarragon (1) Any Sugar (1) ♦,0024,Knockback (+50%),9min 20s,Recipe Book: Northern Expanse,World Traveler - Extended,0250
+,Tater Tots,Potato (2) Any Cooking Oil (1) ♦,0040,None,None,Recipe Book: Breakfast Around the World,World Traveler - Vanilla,0200
+,Tea Eggs,Any Egg (2) Green Tea (1),0024,None,None,Recipe Book: The Golden Delta,World Traveler - Vanilla,0250
+,Temaki Roll,Any Fish (1) Seaweed (1) Cucumber (1) Rice (1),0040,None,None,Linus (10 ),World Traveler - Essential,0150
+,Three Sisters Salad,Any Leafy Green (1) ♦ Summer Squash (1) Corn (1) Navy Beans (3),0100,Farming (+4) Luck (+1),11min 40s,"The Queen of Sauce Around the World 6 Summer, Year 1",,The Queen of Sauce,Around the World,"6 Summer, Year 1",World Traveler - Extended,0500
+,The Queen of Sauce
+Around the World
+"6 Summer, Year 1"
+,Tilapia and Zoodles,Tilapia (1) Zoodles (1) Lemon (1) Sage (1),0088,None,None,Recipe in a Bottle,Home Cook - Extended,0300
+,Tiramisu,Coffee (1) Ladyfingers (1) Cream Cheese (1),0070,None,None,Abigail (8+ ),Home Cook - Vanilla,0265
+,Toffee,Brown Sugar (1) Any Butter (1) ♦ Salt (1),0028,None,None,"Recipe Book: Cakes, Cookies & More",World Traveler - Essential,0300
+,Tomato Soup,Tomato (2) Basil (1) Broth (1),0040,Luck (+1),7min,Harvey (6+ ),Home Cook - Extended,0230
+,Tortilla Roll-Ups,Any Nut Butter (1) ♦ Jelly (1) Tortilla (1),0030,Luck (+1),3min 30s,Recipe in a Bottle,World Traveler - Extended,0150
+,Tortilla Soup,Tortilla (1) Corn (1) Cilantro (1) Chili Powder (1),0060,Defense (+2) Speed (+1),14min,Cooking Lesson #3,World Traveler - Extended,0450
+,Trail Mix,Peanut (2) Almond (2) Chocolate (1) Raisins (1),0020,Stamina Regen. (+1/sec) Max Stamina (+64),9min 20s,Recipe Book: Snack Food & Street Food,World Traveler - Extended,0150
+,Treacle Tart,Any Butter (1) ♦ Any Sugar (1) ♦ Wheat Flour (1),0040,None,None,"Recipe Book: Cakes, Cookies & More",World Traveler - Extended,0300
+,Trenette al Pesto,Semolina Noodles (1) Green Bean (2) Pesto (1) Basil (1),0072,Farming (+5),16min 48s,Cooking Lesson #1,World Traveler - Extended,0650
+,Tres Leches Cake,Any Milk (3) Wheat Flour (1) Any Sugar (1) ♦ Any Egg (1),0040,Luck (+2) Immunity (+4),9min 20s,"The Queen of Sauce Sweet Sensations 16 Winter, Year 2",,The Queen of Sauce,Sweet Sensations,"16 Winter, Year 2",World Traveler - Extended,0450
+,The Queen of Sauce
+Sweet Sensations
+"16 Winter, Year 2"
+,Trifle,Ladyfingers (1) Any Milk (1) Jelly (1) Blackberry (2),0048,None,None,"The Queen of Sauce Sweet Sensations 16 Fall, Year 2",,The Queen of Sauce,Sweet Sensations,"16 Fall, Year 2",World Traveler - Extended,0700
+,The Queen of Sauce
+Sweet Sensations
+"16 Fall, Year 2"
+,Tropical Toss,Starfruit (1) Dragon Fruit (1) Papaya (1) Passion Fruit (1),0080,Immunity (+6),11min 40s,"Ginger Island Resort for data-sort-value=""1400""> 1,400g",World Traveler - Extended,0110
+,Tteokbokki,Rice (1) Any Fish (1) Hot Sauce (1),0080,Speed (+1) Mining (+2),9min 20s,Recipe Book: Whispers of the Peaks,World Traveler - Vanilla,0300
+,Tuna Salad,Tuna (1) Celery (1) Any Mayonnaise (1) ♦,0088,None,None,Recipe Book: Comfort Food & Fare,World Traveler - Extended,0300
+,Tuna Steak,Tuna (1) Sesame Oil (1),0088,None,None,Clint (8+ ),World Traveler - Essential,0250
+,Tzatziki,Any Yogurt (1) ♦ Cucumber (1) Garlic (1),0016,None,None,Recipe Book: The Crescent Sea,World Traveler - Extended,0150
+,Ube Cake,Ube (1) Wheat Flour (1) Any Egg (1) Any Sugar (1) ♦,0032,None,None,"Recipe Book: Cakes, Cookies & More",World Traveler - Extended,0400
+,Ube Halaya,Ube (1) Coconut Milk (1),0048,None,None,"The Queen of Sauce Sweet Sensations 23 Winter, Year 1",,The Queen of Sauce,Sweet Sensations,"23 Winter, Year 1",World Traveler - Extended,0250
+,The Queen of Sauce
+Sweet Sensations
+"23 Winter, Year 1"
+,Udon,Wheat Noodles (1) Spring Onion (1) Seaweed (1),0080,None,None,Sebastian (2+ ),Home Cook - Essential,0350
+,Vanilla Pudding,Vanilla (1) Any Milk (1),0050,None,None,"The Stardrop Saloon for data-sort-value=""100""> 100g",Home Cook - Essential,0185
+,Vegetable Korma,Any Vegetable (3) ♦ Cashew (1) Plain Yogurt (1) Curry Powder (1),0120,None,None,"The Queen of Sauce Around the World 27 Winter, Year 1",,The Queen of Sauce,Around the World,"27 Winter, Year 1",World Traveler - Extended,0550
+,The Queen of Sauce
+Around the World
+"27 Winter, Year 1"
+,Vegetable Pot Pie,Any Root Vegetable (3) ♦ Wheat Flour (1) Any Milk (1),0090,Defense (+4) Max Energy (+80),9min 20s,Caroline (8+ ),World Traveler - Vanilla,0225
+,Vegetable Tempura,Broccoli (1) Sweet Potato (1) Carrot (1) Wheat Flour (1) Any Cooking Oil (1) ♦,0034,None,None,Recipe Book: Whispers of the Peaks,World Traveler - Extended,0250
+,Vinaigrette,Any Cooking Oil (1) ♦ Vinegar (1),-300,None,None,"The Stardrop Saloon for data-sort-value=""100""> 100g",World Traveler - Vanilla,0200
+,Waffles,Wheat Flour (1) Any Egg (1) ♦ Any Butter (1) ♦,0050,None,None,Recipe in a Bottle,Home Cook - Extended,0200
+,Wasabi Peas,Wasabi Root (1) Green Peas (3),0056,Speed (+1),7min,"Night Market , Day 2 data-sort-value=""100""> 100g",World Traveler - Extended,0150
+,Wedge Salad,Lettuce (1) Tomato (1) Any Cheese (1) ♦,0044,None,None,Recipe Book: Comfort Food & Fare,World Traveler - Essential,0250
+,White Chocolate,Cocoa Butter (1) Any Milk (1) Sugar (1),0036,None,None,"The Stardrop Saloon for data-sort-value=""50""> 50g",World Traveler - Extended,0180
+,Wojapi,Cherry (1) Radish (1),0032,None,None,Recipe Book: Foggy Woodlands,World Traveler - Vanilla,0150
+,Yatsuhashi,Rice (1) Cinnamon Sticks (1) Tea Leaves (1),0032,None,None,"The Queen of Sauce Sweet Sensations 23 Winter, Year 2",,The Queen of Sauce,Sweet Sensations,"23 Winter, Year 2",World Traveler - Extended,0300
+,The Queen of Sauce
+Sweet Sensations
+"23 Winter, Year 2"
+,Yellow Rice,Rice (1) Cinnamon Sticks (1) Any Sugar (1) ♦ Raisins (1),0088,Luck (+3),11min 40s,Recipe Book: Sunset Savannas,World Traveler - Extended,0400
+,Yuca Fries,Cassava (1) Any Cooking Oil (1) ♦,0040,None,None,Recipe in a Bottle,Home Cook - Extended,0120
+,Zarusoba,Buckwheat Noodles (1) Seaweed (1) Soy Sauce (1),0030,None,None,"The Queen of Sauce Around the World 6 Winter, Year 2",,The Queen of Sauce,Around the World,"6 Winter, Year 2",World Traveler - Extended,0370
+,The Queen of Sauce
+Around the World
+"6 Winter, Year 2"
+,Zucchini Fritters,Zucchini (1) Wheat Flour (1) Any Cooking Oil (1) ♦,0072,None,None,Gus (8+ ),Home Cook - Essential,0200
